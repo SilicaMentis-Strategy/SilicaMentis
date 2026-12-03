@@ -13,6 +13,7 @@ Source for the SilicaMentis Strategy website: static HTML and assets, no build s
 2. Once linked: changes are made on a branch, Netlify builds a deploy preview, and Kieran reviews and merges to `main`. Merging to `main` publishes to silicamentis.eu.
 
 ## Rules
+- Claude (and any other agent) may push branches and open pull requests here, which only create deploy previews. Merging to `main` publishes the live site, so Kieran merges, unless he authorises a specific merge in writing (in chat or in the pull request). Agreed 3 Dec 2026.
 - Nothing secret goes in this repo (no keys, passwords or tokens). The `.gitignore` blocks the common ones.
 - Pages under `/admin/` are never linked from the site and are kept out of search engines (see the root `netlify.toml`).
 
