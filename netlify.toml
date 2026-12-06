@@ -14,3 +14,10 @@
     X-Robots-Tag = "noindex, nofollow"
     X-Frame-Options = "DENY"
     Cache-Control = "no-store"
+
+# One address for search engines: send www to the bare domain (Netlify's primary domain).
+[[redirects]]
+  from = "https://www.silicamentis.eu/*"
+  to = "https://silicamentis.eu/:splat"
+  status = 301
+  force = true

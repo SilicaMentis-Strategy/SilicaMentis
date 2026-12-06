@@ -1,0 +1,33 @@
+# SilicaMentis Strategy
+
+> SilicaMentis Strategy is an Irish AI strategy practice led by Dr Kieran Hanrahan. It tests AI strategy by building: working prototypes, delivered in weeks, show how AI would affect an organisation's market, customers and business model before it commits budget, people or reputation.
+
+## What it does
+- Builds AI-native prototypes in a private sandbox, using test data or extracts the client chooses to share. Nothing is placed on a live system without the client's explicit written consent.
+- Uses each prototype as research into market structure, customer communication, business models, regulatory compliance, operating model and adoption.
+- Ends each piece of work with a working prototype, the evidence it produced, and a clear recommendation for a board or leadership team.
+- Also offers an AI Market Scan.
+
+## Who it is for
+- Established businesses: boards and leadership teams asking what AI will do to their market, customers and margins.
+- Founders: testing an idea with real people before committing savings, borrowing or investment.
+- Support agencies: enterprise offices and development bodies wanting evidence, not just a plan, before backing a proposition.
+- Investors: seeking proof that a proposition works with real users and data, and an independent read on its risks.
+
+## How an engagement works
+1. A free first conversation, with no obligation, about the strategic question and whether building something is the right way to answer it.
+2. A short written proposal: the assumptions to test, what will be built, the timescale, what is needed from the client's team, and the cost.
+3. A prototype and a readout.
+
+## Questions buyers ask
+- Do you need access to our systems? No. Prototypes run in a private sandbox, using test data or extracts the client chooses to share.
+- Who owns what gets built? The client. The original code written for the prototype is theirs, and what they share is kept confidential.
+- What does it cost? The first conversation is free. After that, every engagement is scoped and priced in writing before any work begins, with no open-ended fees.
+
+## About
+Kieran Hanrahan designs and builds the prototypes himself. He holds a Doctorate for research into cross-sectoral partnerships focused on ESG compliance, and a first-class master's in strategic management and planning from the Smurfit School, University College Dublin. SilicaMentis Strategy is based in Ireland.
+
+## Links
+- Home page: https://silicamentis.eu/
+- Privacy and confidentiality: https://silicamentis.eu/privacy.html
+- Contact: kieran@silicamentis.eu
