@@ -1,0 +1,30 @@
+# robots.txt for silicamentis.eu
+# Search engines and AI assistants' crawlers are welcome on the public pages.
+# The private admin area is kept out.
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# AI crawlers, named so the welcome is explicit
+User-agent: GPTBot
+Allow: /
+Disallow: /admin/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin/
+
+User-agent: CCBot
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://silicamentis.eu/sitemap.xml
