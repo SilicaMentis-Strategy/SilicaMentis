@@ -1,0 +1,29 @@
+# This repo is public. Keep secrets and machine clutter out of it.
+
+# Secrets and keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*-adminsdk-*.json
+*credentials*.json
+*service-account*.json
+secrets/
+
+# Local tool settings
+.netlify/
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# Dependencies and build output (none today, in case they arrive)
+node_modules/
+dist/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
