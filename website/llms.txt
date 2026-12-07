@@ -24,6 +24,9 @@
 - Who owns what gets built? The client. The original code written for the prototype is theirs, and what they share is kept confidential.
 - What does it cost? The first conversation is free. After that, every engagement is scoped and priced in writing before any work begins, with no open-ended fees.
 
+## Associates
+SilicaMentis Strategy stays small and brings in independent associates, mainly in Ireland and the UK, where an engagement needs more depth: marketing and communications, sector expertise, technical building, regulation and risk, finance and investment, customer and market research, product and service design, and change and adoption. Associates work under SilicaMentis's own terms, are named only with their consent, and are checked for conflicts before joining an engagement. Specialists can enquire through the associate form in the About section: https://silicamentis.eu/#associates
+
 ## About
 Kieran Hanrahan designs and builds the prototypes himself. He holds a Doctorate for research into cross-sectoral partnerships focused on ESG compliance, and a first-class master's in strategic management and planning from the Smurfit School, University College Dublin. SilicaMentis Strategy is based in Ireland.
 

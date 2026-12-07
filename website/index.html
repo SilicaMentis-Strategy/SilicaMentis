@@ -283,6 +283,23 @@ p { margin: 0; }
 .about-band h2 { font-size: clamp(34px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -0.025em; }
 .about-band .body { display: flex; flex-direction: column; gap: 18px; font-size: 17px; }
 
+/* ===== Associates (part of About) ===== */
+.about-band .wrap.associates { display: block; padding-top: 0; }
+.associates-inner { border-top: 2px solid var(--flint); padding-top: 56px; }
+.assoc-title { font-size: clamp(30px, 3.6vw, 42px); line-height: 1.08; letter-spacing: -0.02em; }
+.associates .lead { margin-top: 16px; max-width: 760px; font-size: 19px; }
+.assoc-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px 80px; }
+.associates h4 { margin: 0 0 14px; font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.2; }
+.associates h4.spaced { margin-top: 40px; }
+.associates p { font-size: 16px; }
+.assoc-grid > div > p { max-width: 560px; }
+.assoc-list { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 16px; line-height: 1.5; }
+.assoc-list li { border-top: 1px solid var(--rule); padding-top: 12px; }
+.assoc-list strong { font-weight: 600; }
+.assoc-join { margin-top: 64px; }
+.assoc-join p { max-width: 680px; font-size: 17px; }
+.associates .form-card { margin-top: 32px; }
+
 /* ===== Start / form ===== */
 .start { background: var(--flint-deep); }
 .start .wrap.top { padding-top: 128px; padding-bottom: 104px; }
@@ -680,6 +697,137 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       <p>Before that came almost twenty years leading business development for charities and not-for-profits, twenty years running his own training and consultancy firm, technology roles in commercial semi-state companies, and a start in the civil service.</p>
     </div>
   </div>
+
+  <!-- ===== 07 About · Associates =====
+       Copy approved by Kieran on 7 Dec 2026 (Claude Doc "SilicaMentis – Associates page draft").
+       Not to go live until the solicitor has approved this section and the associate agreement. -->
+  <div class="wrap associates" id="associates">
+    <div class="associates-inner">
+      <p class="eyebrow">Associates</p>
+      <h3 class="assoc-title">Small by design. Specialist where it counts.</h3>
+      <p class="lead">SilicaMentis Strategy is a small practice, and it will stay that way. Clients work with the person who asks the questions and builds the evidence. Where an engagement needs more depth – a sector, a discipline, a market – SilicaMentis brings in an associate who has done that work for real.</p>
+
+      <div class="assoc-grid">
+        <div>
+          <h4>Who SilicaMentis works with</h4>
+          <p>Associates are independent specialists, mainly in Ireland and the UK, with a track record they can show. The network is growing in these areas:</p>
+          <ul class="assoc-list">
+            <li><strong>Marketing and communications</strong> – brand, content, storytelling and video for senior audiences.</li>
+            <li><strong>Sector specialists</strong> – people who know how a particular market really works.</li>
+            <li><strong>Technical builders</strong> – developers and data specialists who can work in a private sandbox.</li>
+            <li><strong>Regulation and risk</strong> – data protection, the EU AI Act, and sector regulation.</li>
+            <li><strong>Finance and investment</strong> – founders' and investors' view of a proposition.</li>
+            <li><strong>Customer and market research</strong> – testing a proposition with real buyers before money goes into building it.</li>
+            <li><strong>Product and service design</strong> – user research and design that turn a prototype into something people choose to use.</li>
+            <li><strong>Change and adoption</strong> – training and bringing teams with a decision once it is made.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>How it works</h4>
+          <ul class="assoc-list">
+            <li><strong>Engagement by engagement.</strong> There is no retainer and no exclusivity. Each piece of work is scoped and agreed in writing before it starts.</li>
+            <li><strong>The client relationship stays with SilicaMentis.</strong> Associates work only under SilicaMentis's own terms: its associate agreement and its mutual confidentiality agreement.</li>
+            <li><strong>Named with consent.</strong> An associate is named to a client, or on this site, only with their agreement.</li>
+            <li><strong>The same principles apply.</strong> Honesty about limits, client data kept in a private sandbox, and decisions that stay with the client.</li>
+          </ul>
+          <h4 class="spaced">Conflicts of interest</h4>
+          <p>Before any associate joins an engagement, SilicaMentis checks for conflicts against that client by scale, scope and industry. Associates declare current and recent work in the client's sector. Where there is a conflict, or the look of one, the associate does not take part.</p>
+        </div>
+      </div>
+
+      <div class="assoc-join">
+        <h4>Interested?</h4>
+        <p>If you are an independent specialist and this way of working appeals, answer four short questions below. Every enquiry gets a reply within two working days.</p>
+
+        <!--
+          ASSOCIATE ENQUIRY FORM – handled by Netlify Forms (form name "associate-enquiry"), kept apart from client enquiries.
+          Email alerts to kieran@silicamentis.eu: Netlify > Forms > Form notifications, for this form.
+          Change a question by editing the text below; keep each input's name unchanged.
+        -->
+        <div class="form-card">
+          <form id="associate-enquiry" name="associate-enquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="company-website" novalidate>
+            <input type="hidden" name="form-name" value="associate-enquiry">
+            <p hidden><label>Leave this empty: <input name="company-website"></label></p>
+
+            <div class="progress" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+
+            <fieldset class="form-step active" data-step="1">
+              <legend><span class="step-count">Question 1 of 4</span>What is your field?</legend>
+              <div class="choices">
+              <div class="choice"><input type="radio" id="afield0" name="field" value="Marketing and communications" required><label for="afield0">Marketing and communications</label></div>
+              <div class="choice"><input type="radio" id="afield1" name="field" value="Sector specialist"><label for="afield1">Sector specialist</label></div>
+              <div class="choice"><input type="radio" id="afield2" name="field" value="Technical builder"><label for="afield2">Technical builder</label></div>
+              <div class="choice"><input type="radio" id="afield3" name="field" value="Regulation and risk"><label for="afield3">Regulation and risk</label></div>
+              <div class="choice"><input type="radio" id="afield4" name="field" value="Finance and investment"><label for="afield4">Finance and investment</label></div>
+              <div class="choice"><input type="radio" id="afield5" name="field" value="Customer and market research"><label for="afield5">Customer and market research</label></div>
+              <div class="choice"><input type="radio" id="afield6" name="field" value="Product and service design"><label for="afield6">Product and service design</label></div>
+              <div class="choice"><input type="radio" id="afield7" name="field" value="Change and adoption"><label for="afield7">Change and adoption</label></div>
+              <div class="choice"><input type="radio" id="afield8" name="field" value="Other"><label for="afield8">Other</label></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="2">
+              <legend><span class="step-count">Question 2 of 4</span>How do you work today?</legend>
+              <div class="choices">
+              <div class="choice"><input type="radio" id="awork0" name="working" value="Independent or freelance" required><label for="awork0">Independent or freelance</label></div>
+              <div class="choice"><input type="radio" id="awork1" name="working" value="Director of a small firm (1–10 people)"><label for="awork1">Director of a small firm (1–10 people)</label></div>
+              <div class="choice"><input type="radio" id="awork2" name="working" value="In a larger firm, open to associate work"><label for="awork2">In a larger firm, open to associate work</label></div>
+              <div class="choice"><input type="radio" id="awork3" name="working" value="Other"><label for="awork3">Other</label></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="3">
+              <legend><span class="step-count">Question 3 of 4</span>Where are you based?</legend>
+              <div class="choices">
+              <div class="choice"><input type="radio" id="abase0" name="based" value="Republic of Ireland" required><label for="abase0">Republic of Ireland</label></div>
+              <div class="choice"><input type="radio" id="abase1" name="based" value="Northern Ireland"><label for="abase1">Northern Ireland</label></div>
+              <div class="choice"><input type="radio" id="abase2" name="based" value="Great Britain"><label for="abase2">Great Britain</label></div>
+              <div class="choice"><input type="radio" id="abase3" name="based" value="Elsewhere in the EU"><label for="abase3">Elsewhere in the EU</label></div>
+              <div class="choice"><input type="radio" id="abase4" name="based" value="Elsewhere"><label for="abase4">Elsewhere</label></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="4">
+              <legend><span class="step-count">Question 4 of 4</span>What would you bring?</legend>
+              <p class="hint">Choose any that apply.</p>
+              <div class="choices">
+              <div class="choice"><input type="checkbox" id="abring0" name="bring" value="Sector knowledge"><label for="abring0">Sector knowledge</label></div>
+              <div class="choice"><input type="checkbox" id="abring1" name="bring" value="Hands-on build or data work"><label for="abring1">Hands-on build or data work</label></div>
+              <div class="choice"><input type="checkbox" id="abring2" name="bring" value="Senior client relationships"><label for="abring2">Senior client relationships</label></div>
+              <div class="choice"><input type="checkbox" id="abring3" name="bring" value="Regulatory or risk expertise"><label for="abring3">Regulatory or risk expertise</label></div>
+              <div class="choice"><input type="checkbox" id="abring4" name="bring" value="Content, video or storytelling"><label for="abring4">Content, video or storytelling</label></div>
+              <div class="choice"><input type="checkbox" id="abring5" name="bring" value="Investment or funding experience"><label for="abring5">Investment or funding experience</label></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-step" data-step="5">
+              <legend><span class="step-count">Last step · Your details</span>Where should I reply?</legend>
+              <div class="fields">
+                <div class="field"><label for="a-name">Name</label><input id="a-name" name="name" autocomplete="name" required></div>
+                <div class="field"><label for="a-email">Email</label><input id="a-email" name="email" type="email" autocomplete="email" required></div>
+                <div class="field wide"><label for="a-profile">Website or LinkedIn profile (optional)</label><input id="a-profile" name="profile" autocomplete="url"></div>
+                <div class="field wide"><label for="a-proudest">The work you are proudest of (optional)</label><textarea id="a-proudest" name="proudest" rows="3"></textarea></div>
+              </div>
+              <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I have read the <a href="privacy.html">privacy notice</a> and agree that SilicaMentis may keep my details to consider me for associate work.</span></label>
+            </fieldset>
+
+            <p class="form-error" role="alert" aria-live="polite"></p>
+            <div class="form-nav">
+              <button type="button" class="button ghost" data-back hidden>Back</button>
+              <button type="button" class="button" data-next>Next</button>
+              <button type="submit" class="button" data-submit hidden>Send</button>
+            </div>
+          </form>
+
+          <div class="form-done" tabindex="-1">
+            <span class="step-count">Received</span>
+            <h3>Thank you – your details are in.</h3>
+            <p>You'll hear from kieran@silicamentis.eu within two working days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 </main>
@@ -797,6 +945,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   <footer class="wrap site-footer">
     <span>© Kieran Hanrahan 2026</span>
     <span class="links">
+      <a href="#associates">Associates</a>
       <a href="privacy.html">Privacy</a>
       <a href="privacy.html#cookies">Cookies</a>
     </span>
@@ -804,42 +953,51 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 </section>
 
 <script>
-/* Enquiry form: one step at a time, then send to Netlify in the background. */
+/* Multi-step forms (client enquiry and associate enquiry): one step at a time, then send to Netlify in the background. */
 (function () {
   document.documentElement.classList.add('js');
-  var form = document.getElementById('enquiry'); if (!form) return;
-  var steps = form.querySelectorAll('.form-step'), bars = form.querySelectorAll('.progress span');
-  var back = form.querySelector('[data-back]'), next = form.querySelector('[data-next]'), send = form.querySelector('[data-submit]');
-  var err = form.querySelector('.form-error'), done = document.querySelector('.form-done'), i = 0;
-  function show(n) {
-    i = n;
-    steps.forEach(function (s, k) { s.classList.toggle('active', k === n); });
-    bars.forEach(function (b, k) { b.classList.toggle('on', k <= n); });
-    back.hidden = n === 0; next.hidden = n === steps.length - 1; send.hidden = n !== steps.length - 1;
-    err.textContent = '';
+  function setup(form) {
+    var steps = form.querySelectorAll('.form-step'), bars = form.querySelectorAll('.progress span');
+    var back = form.querySelector('[data-back]'), next = form.querySelector('[data-next]'), send = form.querySelector('[data-submit]');
+    var err = form.querySelector('.form-error'), done = form.parentNode.querySelector('.form-done'), i = 0;
+    function show(n) {
+      i = n;
+      steps.forEach(function (s, k) { s.classList.toggle('active', k === n); });
+      bars.forEach(function (b, k) { b.classList.toggle('on', k <= n); });
+      back.hidden = n === 0; next.hidden = n === steps.length - 1; send.hidden = n !== steps.length - 1;
+      err.textContent = '';
+    }
+    function valid(n) {
+      var s = steps[n], boxes = s.querySelectorAll('input[type=radio],input[type=checkbox]:not([name=consent])');
+      if (boxes.length && !s.querySelector('input:checked:not([name=consent])')) { err.textContent = 'Please choose an answer to continue.'; return false; }
+      var bad = s.querySelector('input:invalid, textarea:invalid');
+      if (bad) { err.textContent = bad.name === 'consent' ? 'Please confirm you have read the privacy notice.' : 'Please add your name and a valid email address.'; bad.focus(); return false; }
+      return true;
+    }
+    next.addEventListener('click', function () { if (valid(i)) show(i + 1); });
+    back.addEventListener('click', function () { show(i - 1); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); if (!valid(i)) return;
+      send.disabled = true; send.textContent = 'Sending…';
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() })
+        .then(function (r) { if (!r.ok) throw 0; form.style.display = 'none'; done.style.display = 'block'; done.focus(); })
+        .catch(function () { send.disabled = false; send.textContent = 'Send'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
+    });
+    show(0);
+    return done;
   }
-  function valid(n) {
-    var s = steps[n], boxes = s.querySelectorAll('input[type=radio],input[type=checkbox]:not([name=consent])');
-    if (boxes.length && !s.querySelector('input:checked:not([name=consent])')) { err.textContent = 'Please choose an answer to continue.'; return false; }
-    var bad = s.querySelector('input:invalid, textarea:invalid');
-    if (bad) { err.textContent = bad.name === 'consent' ? 'Please confirm you have read the privacy notice.' : 'Please add your name and a valid email address.'; bad.focus(); return false; }
-    return true;
+
+  var enquiry = document.getElementById('enquiry');
+  if (enquiry) {
+    var done = setup(enquiry);
+    var bk = document.querySelector('[data-booking]');
+    if (bk && bk.getAttribute('href') === '#') {
+      document.querySelector('[data-booking-wrap]').hidden = true;
+      done.querySelector('p').textContent = "You'll hear back from kieran@silicamentis.eu within two working days.";
+    }
   }
-  next.addEventListener('click', function () { if (valid(i)) show(i + 1); });
-  back.addEventListener('click', function () { show(i - 1); });
-  form.addEventListener('submit', function (e) {
-    e.preventDefault(); if (!valid(i)) return;
-    send.disabled = true; send.textContent = 'Sending…';
-    fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() })
-      .then(function (r) { if (!r.ok) throw 0; form.style.display = 'none'; done.style.display = 'block'; done.focus(); })
-      .catch(function () { send.disabled = false; send.textContent = 'Send'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
-  });
-  var bk = document.querySelector('[data-booking]');
-  if (bk && bk.getAttribute('href') === '#') {
-    document.querySelector('[data-booking-wrap]').hidden = true;
-    done.querySelector('p').textContent = "You'll hear back from kieran@silicamentis.eu within two working days.";
-  }
-  show(0);
+  var associate = document.getElementById('associate-enquiry');
+  if (associate) setup(associate);
 })();
 </script>
 
