@@ -384,12 +384,30 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 .faq p { margin-top: 8px; font-size: 16px; color: #E2DDD3; }
 
 
+/* ===== Shorter page ===== */
+.questions .wrap, .engage .wrap, .work .wrap, .audience .wrap { padding-top: 96px; padding-bottom: 96px; }
+.about-band .wrap { padding-top: 88px; padding-bottom: 88px; }
+.start .wrap.top { padding-top: 96px; }
+.shows { margin-top: 40px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px 24px; }
+.shows-label { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--steel); }
+.shows ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.shows li { background: var(--paper); border: 1px solid var(--rule); padding: 6px 12px; font-size: 15px; }
+.approach .stage { background: var(--paper); }
+.short-list { list-style: none; margin: 0; padding: 0; }
+.short-list li { border-top: 1px solid var(--rule); padding: 14px 0; font-size: 17px; }
+.short-list.not-fit li { color: var(--steel); }
+.cases.short { gap: 16px; margin-top: 48px; }
+.cases.short .case { padding: 28px 32px; }
+.cases.short .case h3 { font-size: 24px; }
+.cases.short .status { margin-top: 8px; }
+
 /* ===== Narrow screens ===== */
 @media (max-width: 820px) {
   .steps, .lenses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero .wrap { padding-top: 96px; }
 }
 @media (max-width: 560px) {
+  .questions .wrap, .engage .wrap, .work .wrap, .audience .wrap, .about-band .wrap, .start .wrap.top { padding-top: 64px; padding-bottom: 64px; }
   .lenses, .choices, .fields { grid-template-columns: minmax(0, 1fr); }
   .case { padding: 32px 24px; }
   .form-card { padding: 28px 20px; }
@@ -420,8 +438,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
     </a>
     <nav class="site-nav" aria-label="Sections">
       <a href="#questions">The questions</a>
-      <a href="#approach">Approach</a>
-      <a href="#fit">Who it's for</a>
+      <a href="#approach">How it works</a>
       <a href="#work">Work</a>
       <a href="#start" class="nav-cta">Free first conversation</a>
     </nav>
@@ -435,7 +452,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   <div class="wrap">
     <p class="eyebrow">AI strategy for boards and senior managers · Ireland</p>
     <h1>Are you asking the right questions about AI<span class="spark">?</span></h1>
-    <p class="hero-lead">Most conversations about AI, in the boardroom and the senior team, begin with risk, tools and protecting data. The questions that decide market position come later – if they come at all. SilicaMentis helps boards and senior managers find those questions, then tests the answers by building a working prototype on your own data, in weeks, before you commit budget, people or reputation.</p>
+    <p class="hero-lead">Most AI conversations start with risk and tools. The questions that decide market position come later, if at all. SilicaMentis helps you find those questions, then tests the answers with a working prototype, in weeks, before you commit budget, people or reputation.</p>
     <div class="hero-actions">
       <a class="button" href="#start">Book a free first conversation</a>
       <a class="secondary" href="#questions">See the questions</a>
@@ -468,7 +485,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
     <p class="eyebrow">01 · The questions</p>
     <h2 class="section-title">Ask this instead.</h2>
     <!-- LATER: when the video series is live, change this intro to "Here are the latest questions…" and link each pair to its video. -->
-    <p class="section-intro">A sample of the questions. The first column is where most boards and senior teams start: defence. The second is where market position is decided. Whatever the topic, the questions worth testing are strategic – about where you compete, what you invest in and what you stop.</p>
+    <p class="section-intro">A sample of the questions. Each one is strategic: where you compete, what you invest in, what you stop.</p>
 
     <div class="pairs">
       <div class="pairs-head" aria-hidden="true"><span>Often asked</span><span class="instead">Ask this instead</span></div>
@@ -478,237 +495,93 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       <div class="pair"><p class="asked">Are we compliant with the EU AI Act?</p><p class="instead">Which of our strategic bets rest on assumptions AI is about to change?</p></div>
     </div>
 
-    <p class="closing">A plan on paper cannot answer the second set with confidence. A working prototype, built on your own data, shows how the answer would work in your business.</p>
+    <p class="closing">A plan on paper cannot answer the second column with confidence. A working prototype can.</p>
   </div>
 </section>
 
-<!-- ===== 02 The approach ===== -->
-<section id="approach" class="approach">
+<!-- ===== 02 How it works ===== -->
+<section id="approach" class="engage approach">
   <div class="wrap">
-    <p class="eyebrow">02 · The approach</p>
-    <h2 class="section-title">Build to learn, not to launch.</h2>
-    <p class="section-intro">Each step is short, and each one is designed to answer a question rather than produce a finished product.</p>
-
-    <ol class="steps">
-      <li>
-        <span class="step-num">01</span>
-        <span class="step-name">Frame</span>
-        <span class="step-text">Set out the proposition and name its riskiest assumptions.</span>
-      </li>
-      <li>
-        <span class="step-num">02</span>
-        <span class="step-name">Build</span>
-        <span class="step-text">Produce the smallest working version (MVP) that can test them.</span>
-      </li>
-      <li>
-        <span class="step-num">03</span>
-        <span class="step-name">Connect</span>
-        <span class="step-text">Link it to real (or test) data, in a private sandbox that never touches your live systems.</span>
-      </li>
-      <li>
-        <span class="step-num">04</span>
-        <span class="step-name">Share</span>
-        <span class="step-text">Put it in the hands of customers, staff, partners or funders – it opens from a link, with no app store.</span>
-      </li>
-      <li>
-        <span class="step-num">05</span>
-        <span class="step-name">Read</span>
-        <span class="step-text">See what it reveals about the impact of AI on the market, the customer and the model.</span>
-      </li>
-      <li>
-        <span class="step-num">06</span>
-        <span class="step-name">Decide</span>
-        <span class="step-text">Proceed, change direction or stop, on evidence-based insights, not opinion.</span>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ===== 03 What building reveals ===== -->
-<section id="reveals" class="reveals dark has-watermark">
-  <div class="wrap">
-    <p class="eyebrow">03 · What building reveals</p>
-    <h2 class="section-title">The prototype is your research.</h2>
-    <p class="section-intro">Building it exposes how AI is likely to reshape a business in six ways that a plan on paper tends to miss.</p>
-
-    <div class="lenses">
-      <article class="lens">
-        <p class="num">i</p>
-        <h3>Market structure</h3>
-        <p>When AI enters a sector, value moves. Building shows where it moves to:</p>
-        <ul>
-          <li>whether accumulated knowledge (data moat) turns out to be the real asset or a potential liability</li>
-          <li>whether dominant platforms and aggregators will grow stronger or get bypassed</li>
-          <li>who ends up owning which parts of the customer journey, and the data that comes with it</li>
-        </ul>
-      </article>
-
-      <article class="lens">
-        <p class="num">ii</p>
-        <h3>Communication</h3>
-        <p>Customers increasingly reach businesses through an AI assistant, chatbot or agent. A prototype tests what that means:</p>
-        <ul>
-          <li>how a business is found, described and ranked when a machine sits in between</li>
-          <li>how content must be structured so AI systems can access and read it</li>
-          <li>which channels and tools your customers already use, and which to add</li>
-        </ul>
-      </article>
-
-      <article class="lens">
-        <p class="num">iii</p>
-        <h3>Business models</h3>
-        <p>When AI cuts costs, the question becomes what is still worth paying for:</p>
-        <ul>
-          <li>where the margin sits once the build cost falls away</li>
-          <li>which parts are defensible and which a competitor can copy in a week</li>
-          <li>what customers will pay for, as opposed to what they say they want</li>
-        </ul>
-      </article>
-
-      <article class="lens">
-        <p class="num">iv</p>
-        <h3>Regulatory compliance</h3>
-        <p>Building surfaces obligations that a plan can leave vague:</p>
-        <ul>
-          <li>which EU AI Act obligations apply, and at what level of risk</li>
-          <li>what GDPR requires for the data the product collects</li>
-          <li>which markets and jurisdictions to operate in, given their regulation</li>
-        </ul>
-      </article>
-
-      <article class="lens">
-        <p class="num">v</p>
-        <h3>Operating model</h3>
-        <p>When AI does more of the work, the shape of the business changes:</p>
-        <ul>
-          <li>which tasks AI handles reliably and which still need people</li>
-          <li>what resourcing a pilot or launch needs as it grows</li>
-          <li>where human review must stay in the loop for critical oversight</li>
-        </ul>
-      </article>
-
-      <article class="lens">
-        <p class="num">vi</p>
-        <h3>Adoption</h3>
-        <p>What people say in a survey and what they do with a working product differ:</p>
-        <ul>
-          <li>whether people come back after the first use, and what needs to improve</li>
-          <li>which features they use, which they ignore and what they suggest</li>
-          <li>whether they would pay, recommend or switch</li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 04 How an engagement works ===== -->
-<section class="engage">
-  <div class="wrap">
-    <p class="eyebrow">04 · How an engagement works</p>
+    <p class="eyebrow">02 · How it works</p>
     <h2 class="section-title">Questions first. Then evidence.</h2>
-    <p class="section-intro">The question, the data and the decision are yours, so each piece of work is shaped around them. What stays the same is the order: the right question before anything is built.</p>
+    <p class="section-intro">Three steps, each agreed before it starts. A prototype shows what is possible and where the risks lie. It is not proof of market success.</p>
 
     <div class="stages">
       <div class="stage free">
         <p class="tag">Free</p>
         <h3>A first conversation</h3>
-        <p>Thirty minutes to establish whether the question in front of you is strategic, and whether building something is the right way to answer it. If it isn't, you will hear that too.</p>
+        <p>Thirty minutes on the decision in front of you, and whether building something is the right way to answer it.</p>
       </div>
       <div class="stage">
         <p class="tag">Fixed fee</p>
         <h3>An AI Market Scan</h3>
-        <p>A short diagnostic for your board or senior team: the questions you should be asking about AI in your market, ranked, and which one is worth testing first. Scope and price agreed in writing before work starts.</p>
+        <p>The questions you should be asking about AI in your market, ranked, and which one to test first.</p>
       </div>
       <div class="stage">
         <p class="tag">Priced in writing</p>
         <h3>A prototype and a readout</h3>
-        <p>A working prototype that tests the chosen question on your own data, the evidence it produced, and a clear recommendation your board or senior team can act on.</p>
+        <p>A working prototype on your own data, in a private sandbox, and a clear recommendation you can act on.</p>
       </div>
     </div>
 
-    <div class="closing">
-      <p>The first conversation is free, and carries no obligation.</p>
-      <a class="button ghost" href="#start">Start with four short questions</a>
+    <div class="shows">
+      <p class="shows-label">What a prototype shows</p>
+      <ul>
+        <li>Market structure</li><li>How customers find you</li><li>Business model</li><li>Regulation</li><li>Operating model</li><li>Adoption</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== 05 Who it's for ===== -->
+<!-- ===== 03 Who it's for ===== -->
 <section id="fit" class="audience">
   <div class="wrap">
     <div style="grid-column: 1 / -1">
-      <p class="eyebrow">05 · Who it's for</p>
-      <h2 class="section-title">For decisions about direction, not deployment.</h2>
-      <p class="section-intro">SilicaMentis works on the questions that set strategy – where to compete, what to invest in, what to stop. It does not work on how to implement AI or how to run it day to day.</p>
+      <p class="eyebrow">03 · Who it's for</p>
+      <h2 class="section-title">Direction, not deployment.</h2>
     </div>
     <div>
-      <p class="eyebrow">A fit when you are</p>
-      <ul class="plain-list">
-        <li><strong>A board or senior management team</strong>Deciding how AI changes your market position, business model or investment priorities.</li>
-        <li><strong>An investor</strong>Assessing how AI changes the prospects of a business you own or are considering.</li>
-        <li><strong>A founder</strong>Deciding what to build and for whom, before committing savings, borrowing or investment.</li>
-        <li><strong>An enterprise or development body</strong>Shaping AI strategy for the companies you support, with evidence rather than just a plan.</li>
+      <p class="eyebrow">A fit for</p>
+      <ul class="short-list">
+        <li>Boards and senior management teams deciding how AI changes their market position</li>
+        <li>Investors assessing a business they own or are considering</li>
+        <li>Founders deciding what to build, before committing savings, borrowing or investment</li>
+        <li>Enterprise and development bodies shaping AI strategy for the companies they support</li>
       </ul>
     </div>
     <div>
-      <p class="eyebrow">Not a fit when you need</p>
-      <ul class="plain-list not-fit">
-        <li><strong>Tactical</strong>Help choosing, buying or rolling out AI tools.</li>
-        <li><strong>Tactical</strong>AI training for staff, or prompt and productivity workshops.</li>
-        <li><strong>Operational</strong>Process automation or efficiency projects.</li>
-        <li><strong>Operational</strong>IT implementation, integration or ongoing support.</li>
+      <p class="eyebrow">Not a fit for</p>
+      <ul class="short-list not-fit">
+        <li>Choosing or rolling out AI tools</li>
+        <li>Staff AI training</li>
+        <li>Process automation or efficiency projects</li>
+        <li>IT implementation and support</li>
       </ul>
-      <p class="fit-close">If the question is how to do something with AI, others will serve you better. If it is whether, where and what it means for the business, start here.</p>
     </div>
   </div>
 </section>
 
-<!-- ===== 06 Work in brief ===== -->
+<!-- ===== 04 Work in brief ===== -->
 <section id="work" class="work">
   <div class="wrap">
-    <p class="eyebrow">06 · Work in brief</p>
+    <p class="eyebrow">04 · Work in brief</p>
     <h2 class="section-title">Three recent propositions.</h2>
     <p class="section-intro">Strategic work is confidential, so clients are not named.</p>
 
-    <div class="cases">
+    <div class="cases short">
       <article class="case">
-        <div>
-          <h3>A consumer app for outdoor and leisure pursuits</h3>
-          <p class="status">Built in-house</p>
-        </div>
-        <div class="detail">
-          <p><strong>The proposition</strong> – a mobile app that ranks locations by live conditions for an outdoor activity.</p>
-          <p><strong>What was built</strong> – a working app that installs from a link, drawing on public open data for weather, tides, sea state and geographical mapping, combined with established community-of-practice data.</p>
-        </div>
-        <p><strong>What it revealed</strong> – public open data could replace much of what would once have been bought in. The real competitive asset was the community's knowledge. Building it surfaced safety and liability questions early, which reshaped what the product would recommend. Testing also highlighted quality assurance.</p>
+        <div><h3>A consumer app for outdoor pursuits</h3><p class="status">Built in-house</p></div>
+        <p><strong>What it showed</strong> – public open data replaced much of what would once have been bought in. The real asset was the community's knowledge.</p>
       </article>
-
       <article class="case">
-        <div>
-          <h3>An engine for testing strategic decisions</h3>
-          <p class="status">Private client</p>
-        </div>
-        <div class="detail">
-          <p><strong>The proposition</strong> – an orchestrated 10-agent system that tests business plans and strategic options against each other before money is committed.</p>
-          <p><strong>What was built</strong> – a pipeline that runs a plan through a series of analytical passes, each handled by a different, independent AI specialist agent, with every step recorded.</p>
-        </div>
-        <p><strong>What it revealed</strong> – a single AI model's view can be confident and still mislead, and disagreement between independent agents is itself useful evidence. It showed the value of combining different perspectives and analytical tools, and how much an AI-built platform depends on its providers – which models it can access, where data is processed, and on what terms.</p>
+        <div><h3>An engine for testing strategic decisions</h3><p class="status">Private client</p></div>
+        <p><strong>What it showed</strong> – a single AI model can be confident and still mislead. Disagreement between independent agents is useful evidence.</p>
       </article>
-
       <article class="case">
-        <div>
-          <h3>A platform for online communities of practice</h3>
-          <p class="status">In development · private client</p>
-        </div>
-        <div class="detail">
-          <p><strong>The proposition</strong> – an AI-native platform that lets the owner of an online community of practice build an individualised plan for each member, and tailor service offers to that plan – both the owner's services and those of third-party providers.</p>
-          <p><strong>What was built</strong> – a prototype that draws on a member's goals and context to produce a personal plan, then matches services from the owner and from third-party providers to each dimension in that plan, anticipating needs one member at a time.</p>
-        </div>
-        <p><strong>What it revealed</strong> – when AI can produce content on demand, a community's value moves from what it publishes to how well it knows each member. Personalisation depends on members choosing to share what they want, so consent and trust shape the product as much as the technology does. The offer stops being a catalogue and becomes a sequence fitted to each person. AI has the capacity to anticipate need, creating new value for customers and businesses alike.</p>
+        <div><h3>A platform for online communities of practice</h3><p class="status">In development · private client</p></div>
+        <p><strong>What it showed</strong> – when AI can produce content on demand, value moves from what a community publishes to how well it knows each member.</p>
       </article>
     </div>
-
-    <p class="bridge">The same method applies inside an established business: pick the strategic assumption that matters most, build the smallest thing that tests it, and let the evidence inform the decision.</p>
 
     <!-- CLIENT QUOTE: used with the client's approval. -->
     <figure class="quote">
@@ -718,25 +591,11 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
-<!-- ===== 07 Principles ===== -->
-<section class="principles audience">
-  <div class="wrap" style="padding-top: 120px">
-    <div style="grid-column: 1 / -1">
-      <p class="eyebrow">07 · Principles</p>
-      <ul class="plain-list">
-        <li><strong>Honest about limits</strong>A prototype shows what is possible and where the risks lie. It is not proof of market success.</li>
-        <li><strong>Your data, sandboxed and private</strong>Nothing is placed on a live system, and your data is used only for the work you ask for. Any change requires your explicit written consent.</li>
-        <li><strong>The decision stays with you</strong>SilicaMentis leads the questions and the testing. Your board or senior team makes the call.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 08 About ===== -->
+<!-- ===== 05 About ===== -->
 <section class="about-band">
   <div class="wrap">
     <div>
-      <p class="eyebrow">08 · About</p>
+      <p class="eyebrow">05 · About</p>
       <h2>Strategy, tested by building.</h2>
       <!-- HEADSHOT: assets/kieran-hanrahan.jpg – a still from Kieran's HeyGen avatar video (Q20), 660px square.
            To replace it, save a new square photo (at least 600px) under the same name.
@@ -746,19 +605,18 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       </figure>
     </div>
     <div class="body">
-      <p>SilicaMentis Strategy is led by Kieran Hanrahan. He designs and builds AI-native prototypes himself, so the strategic question and the working evidence come from the same person.</p>
-      <p>He holds a Doctorate for research into Cross Sectoral Partnerships focused on ESG compliance, and a master's (1st class) in strategic management and planning from the Smurfit School, University College Dublin.</p>
-      <p>Before that came almost twenty years leading business development for charities and not-for-profits, twenty years running his own training and consultancy firm, technology roles in commercial semi-state companies, and a start in the civil service.</p>
+      <p>SilicaMentis Strategy is led by Dr Kieran Hanrahan. He designs and builds the prototypes himself, so the strategic question and the evidence come from the same person.</p>
+      <p>He holds a Doctorate for research into cross-sectoral partnerships focused on ESG compliance, and a first-class master's in strategic management and planning from the Smurfit School, University College Dublin.</p>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ===== 09 Start: the short form ===== -->
+<!-- ===== 06 Start: the short form ===== -->
 <section id="start" class="start dark has-watermark">
   <div class="wrap top">
-    <p class="eyebrow">09 · Start here</p>
+    <p class="eyebrow">06 · Start here</p>
     <h2>What decision is in front of you?</h2>
     <p class="intro">Four short questions and your contact details, about a minute. They shape a free first conversation around your decision, not a generic pitch.</p>
 
