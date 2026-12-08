@@ -401,6 +401,39 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 .cases.short .case h3 { font-size: 24px; }
 .cases.short .status { margin-top: 8px; }
 
+/* ===== Hero: quiet link to the two-question check ===== */
+.hero-check { margin-top: 22px; font-size: 16px; }
+.hero-check a { color: #E2DDD3; text-underline-offset: 4px; }
+.hero-check a:hover { color: var(--spark); }
+
+/* ===== Where are you? ===== */
+.where { background: #FFFFFF; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.where .wrap { padding-top: 72px; padding-bottom: 72px; }
+.where-head { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; }
+.where-head h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.08; letter-spacing: -0.02em; }
+.where-head p { font-size: 18px; color: var(--steel); }
+.positions { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.position { display: flex; flex-direction: column; gap: 10px; min-height: 180px; padding: 22px; text-decoration: none; }
+.position:hover { outline: 3px solid var(--flint); outline-offset: 2px; }
+.pos-name { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.pos-text { flex: 1; font-size: 17px; line-height: 1.45; }
+.pos-next { font-size: 15px; font-weight: 600; }
+.position.hold { background: var(--paper-deep); color: var(--flint); }
+.position.hold .pos-name { color: var(--steel); }
+.position.assess { background: var(--paper); color: var(--flint); border: 2px solid var(--spark); padding: 20px; }
+.position.assess .pos-name, .position.assess .pos-next, .position.hold .pos-next { color: var(--spark-dark); }
+.position.trial { background: var(--spark); color: #FFFFFF; }
+.position.adopt { background: var(--flint); color: var(--paper); }
+.position.adopt .pos-name { color: var(--steel-light); }
+.where-warn { margin-top: 18px; font-size: 16px; color: var(--steel); }
+.approach .stage.scan, .approach .stage.prototype { outline: 2px solid var(--spark); outline-offset: -2px; }
+
+/* ===== Form: position card ===== */
+.position-card { margin-bottom: 28px; padding: 20px 22px; background: var(--flint); color: var(--paper); }
+.position-card .step-count { color: var(--steel-light); }
+.pos-word { font-family: var(--serif); font-size: 28px; font-weight: 600; line-height: 1.15; }
+.pos-advice { margin-top: 6px; font-size: 16px; color: #E2DDD3; }
+
 /* ===== Narrow screens ===== */
 @media (max-width: 820px) {
   .steps, .lenses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -457,6 +490,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       <a class="button" href="#start">Book a free first conversation</a>
       <a class="secondary" href="#questions">See the questions</a>
     </div>
+    <p class="hero-check"><a href="#start">Not sure where you stand? Two questions will tell you.</a></p>
 
     <div class="facts">
       <div>
@@ -499,6 +533,39 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
+<!-- ===== Where are you? The four positions, each linked to its step below ===== -->
+<section id="where" class="where">
+  <div class="wrap">
+    <div class="where-head">
+      <h2>Where is your business on AI?</h2>
+      <p>Start where you are.</p>
+    </div>
+    <div class="positions">
+      <a class="position hold" href="#step-conversation">
+        <span class="pos-name">Hold</span>
+        <span class="pos-text">AI is not a priority yet.</span>
+        <span class="pos-next">First conversation →</span>
+      </a>
+      <a class="position assess" href="#step-scan">
+        <span class="pos-name">Assess</span>
+        <span class="pos-text">You know AI matters, but not where or how hard.</span>
+        <span class="pos-next">AI Market Scan →</span>
+      </a>
+      <a class="position trial" href="#step-prototype">
+        <span class="pos-name">Trial</span>
+        <span class="pos-text">You have seen a real opportunity and need proof.</span>
+        <span class="pos-next">Prototype →</span>
+      </a>
+      <a class="position adopt" href="#step-conversation">
+        <span class="pos-name">Adopt</span>
+        <span class="pos-text">You are sure of the value and ready to commit.</span>
+        <span class="pos-next">First conversation →</span>
+      </a>
+    </div>
+    <p class="where-warn">Sure of the value but still waiting? That is where firms get disrupted.</p>
+  </div>
+</section>
+
 <!-- ===== 02 How it works ===== -->
 <section id="approach" class="engage approach">
   <div class="wrap">
@@ -507,17 +574,17 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
     <p class="section-intro">Three steps, each agreed before it starts. A prototype shows what is possible and where the risks lie. It is not proof of market success.</p>
 
     <div class="stages">
-      <div class="stage free">
+      <div class="stage free" id="step-conversation">
         <p class="tag">Free</p>
         <h3>A first conversation</h3>
         <p>Thirty minutes on the decision in front of you, and whether building something is the right way to answer it.</p>
       </div>
-      <div class="stage">
+      <div class="stage scan" id="step-scan">
         <p class="tag">Fixed fee</p>
         <h3>An AI Market Scan</h3>
         <p>The questions you should be asking about AI in your market, ranked, and which one to test first.</p>
       </div>
-      <div class="stage">
+      <div class="stage prototype" id="step-prototype">
         <p class="tag">Priced in writing</p>
         <h3>A prototype and a readout</h3>
         <p>A working prototype on your own data, in a private sandbox, and a clear recommendation you can act on.</p>
@@ -618,7 +685,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   <div class="wrap top">
     <p class="eyebrow">06 · Start here</p>
     <h2>What decision is in front of you?</h2>
-    <p class="intro">Four short questions and your contact details, about a minute. They shape a free first conversation around your decision, not a generic pitch.</p>
+    <p class="intro">Four short questions and your contact details, about a minute. The first two show where you stand straight away. All four shape a free first conversation around your decision, not a generic pitch.</p>
 
     <div class="faq">
       <div>
@@ -645,10 +712,40 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
         <input type="hidden" name="form-name" value="enquiry">
         <p hidden><label>Leave this empty: <input name="company-website"></label></p>
 
+        <input type="hidden" name="position" value="">
+
         <div class="progress" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span></div>
 
+        <!-- POSITION: filled in by the script below once questions 1 and 2 are answered.
+             It uses the stance and sourcing grid from the AI Market Scan playbook. -->
+        <div class="position-card" data-position hidden aria-live="polite">
+          <span class="step-count">Your position</span>
+          <p class="pos-word" data-pos-word></p>
+          <p class="pos-advice" data-pos-advice></p>
+        </div>
+
         <fieldset class="form-step active" data-step="1">
-          <legend><span class="step-count">Question 1 of 4</span>What is your role?</legend>
+          <legend><span class="step-count">Question 1 of 4</span>How sure are you that AI creates value in your market?</legend>
+          <div class="choices">
+          <div class="choice"><input type="radio" id="conf0" name="confidence" value="Not a priority for us yet" data-row="0" required><label for="conf0">Not a priority for us yet</label></div>
+          <div class="choice"><input type="radio" id="conf1" name="confidence" value="We know it matters, not where or how much" data-row="1"><label for="conf1">We know it matters, not where or how much</label></div>
+          <div class="choice"><input type="radio" id="conf2" name="confidence" value="We have seen a real opportunity and need proof" data-row="2"><label for="conf2">We have seen a real opportunity and need proof</label></div>
+          <div class="choice"><input type="radio" id="conf3" name="confidence" value="We are sure, and ready to commit" data-row="3"><label for="conf3">We are sure, and ready to commit</label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-step" data-step="2">
+          <legend><span class="step-count">Question 2 of 4</span>How would you most likely get the capability?</legend>
+          <div class="choices">
+          <div class="choice"><input type="radio" id="src0" name="sourcing" value="Wait for the market to settle" data-col="0" required><label for="src0">Wait for the market to settle</label></div>
+          <div class="choice"><input type="radio" id="src1" name="sourcing" value="Buy it from a vendor" data-col="1"><label for="src1">Buy it from a vendor</label></div>
+          <div class="choice"><input type="radio" id="src2" name="sourcing" value="Partner with others" data-col="2"><label for="src2">Partner with others</label></div>
+          <div class="choice"><input type="radio" id="src3" name="sourcing" value="Build it ourselves" data-col="3"><label for="src3">Build it ourselves</label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-step" data-step="3">
+          <legend><span class="step-count">Question 3 of 4</span>What is your role?</legend>
           <div class="choices">
           <div class="choice"><input type="radio" id="role0" name="role" value="Board member or senior executive" required><label for="role0">Board member or senior executive</label></div>
           <div class="choice"><input type="radio" id="role1" name="role" value="Head of a function – operations, digital, marketing, product"><label for="role1">Head of a function – operations, digital, marketing, product</label></div>
@@ -659,34 +756,13 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
           </div>
         </fieldset>
 
-        <fieldset class="form-step" data-step="2">
-          <legend><span class="step-count">Question 2 of 4</span>Who makes the final decision?</legend>
-          <div class="choices">
-          <div class="choice"><input type="radio" id="decider0" name="decider" value="The board" required><label for="decider0">The board</label></div>
-          <div class="choice"><input type="radio" id="decider1" name="decider" value="CEO or leadership team"><label for="decider1">CEO or leadership team</label></div>
-          <div class="choice"><input type="radio" id="decider2" name="decider" value="Investment committee"><label for="decider2">Investment committee</label></div>
-          <div class="choice"><input type="radio" id="decider3" name="decider" value="Me"><label for="decider3">Me</label></div>
-          <div class="choice"><input type="radio" id="decider4" name="decider" value="Not yet clear"><label for="decider4">Not yet clear</label></div>
-          </div>
-        </fieldset>
-
-        <fieldset class="form-step" data-step="3">
-          <legend><span class="step-count">Question 3 of 4</span>When does it need to be made?</legend>
+        <fieldset class="form-step" data-step="4">
+          <legend><span class="step-count">Question 4 of 4</span>When does the decision need to be made?</legend>
           <div class="choices">
           <div class="choice"><input type="radio" id="timing0" name="timing" value="Within three months" required><label for="timing0">Within three months</label></div>
           <div class="choice"><input type="radio" id="timing1" name="timing" value="Within six months"><label for="timing1">Within six months</label></div>
           <div class="choice"><input type="radio" id="timing2" name="timing" value="Within a year"><label for="timing2">Within a year</label></div>
           <div class="choice"><input type="radio" id="timing3" name="timing" value="Exploring for now"><label for="timing3">Exploring for now</label></div>
-          </div>
-        </fieldset>
-
-        <fieldset class="form-step" data-step="4">
-          <legend><span class="step-count">Question 4 of 4</span>How can I help?</legend>
-          <div class="choices">
-          <div class="choice"><input type="radio" id="help0" name="help" value="A free first conversation to talk it through" required><label for="help0">A free first conversation to talk it through</label></div>
-          <div class="choice"><input type="radio" id="help1" name="help" value="An AI Market Scan"><label for="help1">An AI Market Scan</label></div>
-          <div class="choice"><input type="radio" id="help2" name="help" value="A prototype to test a specific proposition"><label for="help2">A prototype to test a specific proposition</label></div>
-          <div class="choice"><input type="radio" id="help3" name="help" value="Not sure yet – help me work out the right step"><label for="help3">Not sure yet – help me work out the right step</label></div>
           </div>
         </fieldset>
 
@@ -760,6 +836,34 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       .then(function (r) { if (!r.ok) throw 0; form.style.display = 'none'; done.style.display = 'block'; done.focus(); })
       .catch(function () { send.disabled = false; send.textContent = 'Send'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
   });
+  /* Position: questions 1 and 2 place the visitor on the stance and sourcing grid.
+     Rows: confidence in value (Hold, Assess, Trial, Adopt). Columns: Wait, Buy, Partner, Build. */
+  var grid = [
+    ['MONITOR', 'MONITOR', 'MONITOR', 'MONITOR'],
+    ['MONITOR', 'SCAN', 'JOINT SCAN', 'SCAN'],
+    ['MONITOR', 'PROTOTYPE', 'PROTOTYPE', 'PROTOTYPE'],
+    ['DISRUPTED', 'PROCURE', 'DISRUPT', 'LEAD']
+  ];
+  var advice = {
+    'MONITOR': 'Not yet worth acting on. We will talk through what to watch, and when to move.',
+    'SCAN': 'Start with an AI Market Scan, before you choose how to source anything.',
+    'JOINT SCAN': 'Scan it with your partners, sharing the cost and the view.',
+    'PROTOTYPE': 'Test it in a working prototype before you commit budget.',
+    'PROCURE': 'You are ready to buy. The first conversation makes sure you buy the right thing.',
+    'DISRUPT': 'You are placed to disrupt across boundaries. Pressure-test the plan first.',
+    'LEAD': 'You are set to lead. Make sure what you build is hard for others to copy.',
+    'DISRUPTED': 'Sure of the value but still waiting? That is how firms get disrupted.'
+  };
+  var card = form.querySelector('[data-position]'), posIn = form.querySelector('input[name=position]');
+  function place() {
+    var r = form.querySelector('input[name=confidence]:checked'), c = form.querySelector('input[name=sourcing]:checked');
+    if (!r || !c) { card.hidden = true; posIn.value = ''; return; }
+    var w = grid[+r.getAttribute('data-row')][+c.getAttribute('data-col')];
+    card.querySelector('[data-pos-word]').textContent = w;
+    card.querySelector('[data-pos-advice]').textContent = advice[w];
+    posIn.value = w; card.hidden = false;
+  }
+  form.addEventListener('change', function (e) { if (e.target.name === 'confidence' || e.target.name === 'sourcing') place(); });
   var bk = document.querySelector('[data-booking]');
   if (bk && bk.getAttribute('href') === '#') {
     document.querySelector('[data-booking-wrap]').hidden = true;
