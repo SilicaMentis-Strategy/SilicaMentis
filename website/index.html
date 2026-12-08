@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Strategy Prototyping in Ireland | SilicaMentis Strategy</title>
-<meta name="description" content="Test your AI strategy by building it. Working prototypes in weeks show how AI will affect your market, your customers and your business model – before you commit.">
+<meta name="description" content="Is your board asking the right questions about AI? SilicaMentis helps boards and leadership teams in Ireland find them, then tests the answers with working prototypes in weeks – before you commit.">
 <link rel="canonical" href="https://silicamentis.eu/">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <!-- Link preview for LinkedIn, email and messaging apps -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SilicaMentis Strategy">
-<meta property="og:title" content="Test your AI strategy by building it">
-<meta property="og:description" content="Working prototypes in weeks show how AI will affect your market, your customers and your business model – before you commit.">
+<meta property="og:title" content="Is your board asking the right questions about AI?">
+<meta property="og:description" content="Find the questions that decide market position, then test the answers with a working prototype in weeks – before you commit.">
 <meta property="og:url" content="https://silicamentis.eu/">
 <meta property="og:image" content="https://silicamentis.eu/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Test your AI strategy by building it">
-<meta name="twitter:description" content="Working prototypes in weeks show how AI will affect your market, your customers and your business model – before you commit.">
+<meta name="twitter:title" content="Is your board asking the right questions about AI?">
+<meta name="twitter:description" content="Find the questions that decide market position, then test the answers with a working prototype in weeks – before you commit.">
 <meta name="twitter:image" content="https://silicamentis.eu/assets/og-image.png">
 <!-- Structured data for search engines and AI assistants. Country only: no street address until the company is incorporated. -->
 <script type="application/ld+json">
@@ -74,7 +74,7 @@
         {
           "@type": "Question",
           "name": "What does it cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The first conversation is free. After that, every engagement is scoped and priced in writing before any work begins – no open-ended fees." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The first conversation is free. The AI Market Scan is a fixed fee, and every prototype is scoped and priced in writing before any work begins – no open-ended fees." }
         }
       ]
     }
@@ -211,6 +211,28 @@ p { margin: 0; }
 .why h2 { font-size: clamp(40px, 6vw, 68px); line-height: 1.02; letter-spacing: -0.03em; }
 .why .body { display: flex; flex-direction: column; gap: 22px; font-size: 19px; }
 .why .body p:first-child { font-family: var(--serif); font-size: 24px; line-height: 1.45; }
+
+/* ===== The questions ===== */
+.questions .wrap { padding-top: 120px; padding-bottom: 112px; }
+.pairs { margin-top: 56px; }
+.pairs-head, .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 56px; }
+.pairs-head { padding-bottom: 12px; border-bottom: 2px solid var(--flint); font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--steel); }
+.pairs-head .instead { color: var(--spark-dark); }
+.pair { padding: 26px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.pair .asked { font-size: 19px; color: var(--steel); }
+.pair .instead { font-family: var(--serif); font-size: 24px; font-weight: 500; line-height: 1.35; }
+.questions .closing { margin-top: 40px; max-width: 760px; font-family: var(--serif); font-size: 24px; line-height: 1.45; }
+
+/* ===== Fit / not a fit ===== */
+.not-fit li { border-top-color: var(--rule); color: var(--steel); }
+.not-fit strong { color: var(--flint); }
+.fit-close { margin-top: 32px; font-family: var(--serif); font-size: 22px; line-height: 1.45; }
+
+/* ===== Principles ===== */
+.principles { background: var(--paper); }
+.principles .wrap { padding-top: 0; padding-bottom: 120px; }
+.principles .plain-list { flex-direction: row; flex-wrap: wrap; }
+.principles .plain-list li { flex: 1 1 280px; }
 
 /* ===== Approach ===== */
 .approach { background: var(--paper-deep); }
@@ -395,8 +417,9 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       </span>
     </a>
     <nav class="site-nav" aria-label="Sections">
+      <a href="#questions">The questions</a>
       <a href="#approach">Approach</a>
-      <a href="#reveals">What it reveals</a>
+      <a href="#fit">Who it's for</a>
       <a href="#work">Work</a>
       <a href="#start" class="nav-cta">Free first conversation</a>
     </nav>
@@ -408,15 +431,19 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 <!-- ===== Hero ===== -->
 <section id="top" class="hero has-watermark">
   <div class="wrap">
-    <p class="eyebrow">AI strategy, tested by building · Ireland</p>
-    <h1>Test your AI strategy by building it<span class="spark">.</span></h1>
-    <p class="hero-lead">Whether you are launching something new or asking what AI means for the business you already run, a working prototype in weeks shows how it would actually behave – before you commit budget, people or reputation.</p>
+    <p class="eyebrow">AI strategy for boards and leadership teams · Ireland</p>
+    <h1>Is your board asking the right questions about AI<span class="spark">?</span></h1>
+    <p class="hero-lead">Most board conversations about AI begin with risk, tools and protecting data. The questions that decide market position come later – if they come at all. SilicaMentis helps boards and leadership teams find those questions, then tests the answers by building a working prototype on your own data, in weeks, before you commit budget, people or reputation.</p>
     <div class="hero-actions">
       <a class="button" href="#start">Book a free first conversation</a>
-      <a class="secondary" href="#approach">See the approach</a>
+      <a class="secondary" href="#questions">See the questions</a>
     </div>
 
     <div class="facts">
+      <div>
+        <p class="label">Focus</p>
+        <p class="value">Strategic decisions</p>
+      </div>
       <div>
         <p class="label">Pace</p>
         <p class="value">Weeks, not Months</p>
@@ -433,10 +460,29 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
-<!-- ===== 01 The approach ===== -->
+<!-- ===== 01 The questions ===== -->
+<section id="questions" class="questions">
+  <div class="wrap">
+    <p class="eyebrow">01 · The questions</p>
+    <h2 class="section-title">Ask this instead.</h2>
+    <p class="section-intro">The first column is where most boards start: defence. The second is where market position is decided.</p>
+
+    <div class="pairs">
+      <div class="pairs-head" aria-hidden="true"><span>Often asked</span><span class="instead">Ask this instead</span></div>
+      <div class="pair"><p class="asked">How do we protect our data from AI?</p><p class="instead">When a customer asks an AI assistant who to buy from, does it name us?</p></div>
+      <div class="pair"><p class="asked">Should we build a data moat?</p><p class="instead">Which of our data should we publish, in a form AI systems trust and cite?</p></div>
+      <div class="pair"><p class="asked">Which AI tools should our people be using?</p><p class="instead">Which parts of our business model does AI make cheaper for a new competitor?</p></div>
+      <div class="pair"><p class="asked">Are we compliant with the EU AI Act?</p><p class="instead">Which of our strategic bets rest on assumptions AI is about to change?</p></div>
+    </div>
+
+    <p class="closing">A plan on paper cannot answer the second set with confidence. A working prototype, built on your own data, shows how the answer would actually behave.</p>
+  </div>
+</section>
+
+<!-- ===== 02 The approach ===== -->
 <section id="approach" class="approach">
   <div class="wrap">
-    <p class="eyebrow">01 · The approach</p>
+    <p class="eyebrow">02 · The approach</p>
     <h2 class="section-title">Build to learn, not to launch.</h2>
     <p class="section-intro">Each step is short, and each one is designed to answer a question rather than produce a finished product.</p>
 
@@ -475,10 +521,10 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
-<!-- ===== 02 What building reveals ===== -->
+<!-- ===== 03 What building reveals ===== -->
 <section id="reveals" class="reveals dark has-watermark">
   <div class="wrap">
-    <p class="eyebrow">02 · What building reveals</p>
+    <p class="eyebrow">03 · What building reveals</p>
     <h2 class="section-title">The prototype is your research.</h2>
     <p class="section-intro">Building it exposes how AI is likely to reshape a business in six ways that a plan on paper tends to miss.</p>
 
@@ -552,28 +598,28 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
-<!-- ===== 03 How an engagement works ===== -->
+<!-- ===== 04 How an engagement works ===== -->
 <section class="engage">
   <div class="wrap">
-    <p class="eyebrow">03 · How an engagement works</p>
-    <h2 class="section-title">Every engagement is different.</h2>
-    <p class="section-intro">The question, the data and the decision are yours, so each piece of work is shaped around them. What stays the same is how it starts.</p>
+    <p class="eyebrow">04 · How an engagement works</p>
+    <h2 class="section-title">Questions first. Then evidence.</h2>
+    <p class="section-intro">The question, the data and the decision are yours, so each piece of work is shaped around them. What stays the same is the order: the right question before anything is built.</p>
 
     <div class="stages">
       <div class="stage free">
         <p class="tag">Free</p>
         <h3>A first conversation</h3>
-        <p>We talk through the strategic question you are facing and whether building something is the right way to answer it. If it isn't, you will hear that too.</p>
+        <p>Thirty minutes to establish whether the question in front of you is strategic, and whether building something is the right way to answer it. If it isn't, you will hear that too.</p>
       </div>
       <div class="stage">
-        <p class="tag">Scoped</p>
-        <h3>A proposal fitted to you</h3>
-        <p>A short written scope: the assumptions to test, what will be built, the timescale, what is needed from your team, and the cost.</p>
+        <p class="tag">Fixed fee</p>
+        <h3>An AI Market Scan</h3>
+        <p>A short diagnostic for your board: the questions it should be asking about AI in your market, ranked, and which one is worth testing first. Scope and price agreed in writing before work starts.</p>
       </div>
       <div class="stage">
-        <p class="tag">Delivered</p>
+        <p class="tag">Priced in writing</p>
         <h3>A prototype and a readout</h3>
-        <p>A working prototype, the evidence it produced, and a clear recommendation you can take to your board or leadership team.</p>
+        <p>A working prototype that tests the chosen question on your own data, the evidence it produced, and a clear recommendation your board can act on.</p>
       </div>
     </div>
 
@@ -584,11 +630,42 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
-<!-- ===== 04 Work in brief ===== -->
+<!-- ===== 05 Who it's for ===== -->
+<section id="fit" class="audience">
+  <div class="wrap">
+    <div style="grid-column: 1 / -1">
+      <p class="eyebrow">05 · Who it's for</p>
+      <h2 class="section-title">For decisions about direction, not deployment.</h2>
+      <p class="section-intro">SilicaMentis works on the questions that set strategy – where to compete, what to invest in, what to stop. It does not work on how to implement AI or how to run it day to day.</p>
+    </div>
+    <div>
+      <p class="eyebrow">A fit when you are</p>
+      <ul class="plain-list">
+        <li><strong>A board or leadership team</strong>Deciding how AI changes your market position, business model or investment priorities.</li>
+        <li><strong>An investor</strong>Assessing how AI changes the prospects of a business you own or are considering.</li>
+        <li><strong>A founder</strong>Deciding what to build and for whom, before committing savings, borrowing or investment.</li>
+        <li><strong>An enterprise or development body</strong>Shaping AI strategy for the companies you support, with evidence rather than just a plan.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">Not a fit when you need</p>
+      <ul class="plain-list not-fit">
+        <li><strong>Tactical</strong>Help choosing, buying or rolling out AI tools.</li>
+        <li><strong>Tactical</strong>AI training for staff, or prompt and productivity workshops.</li>
+        <li><strong>Operational</strong>Process automation or efficiency projects.</li>
+        <li><strong>Operational</strong>IT implementation, integration or ongoing support.</li>
+      </ul>
+      <p class="fit-close">If the question is how to do something with AI, others will serve you better. If it is whether, where and what it means for the business, start here.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 Work in brief ===== -->
 <section id="work" class="work">
   <div class="wrap">
-    <p class="eyebrow">04 · Work in brief</p>
+    <p class="eyebrow">06 · Work in brief</p>
     <h2 class="section-title">Three recent propositions.</h2>
+    <p class="section-intro">Strategic work is confidential, so clients are not named.</p>
 
     <div class="cases">
       <article class="case">
@@ -638,34 +715,25 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   </div>
 </section>
 
-<!-- ===== 05 Who it's for / 07 Principles ===== -->
-<section class="audience">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow">05 · Who it's for</p>
-      <ul class="plain-list">
-        <li><strong>Established Businesses</strong>Boards and leadership teams asking what AI will do to their market, customers and margins.</li>
-        <li><strong>Founders</strong>Testing an idea with real people before committing savings, borrowing or investment.</li>
-        <li><strong>Support Agencies</strong>Enterprise offices and development bodies wanting evidence, not just a plan, before backing a proposition.</li>
-        <li><strong>Investors</strong>Seeking proof a proposition works with real users and data, and an independent read on its risks.</li>
-      </ul>
-    </div>
-    <div>
-      <p class="eyebrow">06 · Principles</p>
+<!-- ===== 07 Principles ===== -->
+<section class="principles audience">
+  <div class="wrap" style="padding-top: 120px">
+    <div style="grid-column: 1 / -1">
+      <p class="eyebrow">07 · Principles</p>
       <ul class="plain-list">
         <li><strong>Honest about limits</strong>A prototype shows what is possible and where the risks lie. It is not proof of market success.</li>
         <li><strong>Your data, sandboxed and private</strong>Nothing is placed on a live system, and your data is used only for the work you ask for. Any change requires your explicit written consent.</li>
-        <li><strong>Decisions stay with you</strong>The work informs your decision with evidence; it does not make the decision for you.</li>
+        <li><strong>The decision stays with the board</strong>SilicaMentis leads the questions and the testing. Your board or leadership team makes the call.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ===== 07 About ===== -->
+<!-- ===== 08 About ===== -->
 <section class="about-band">
   <div class="wrap">
     <div>
-      <p class="eyebrow">07 · About</p>
+      <p class="eyebrow">08 · About</p>
       <h2>Strategy, tested by building.</h2>
       <!-- HEADSHOT: assets/kieran-hanrahan.jpg – a still from Kieran's HeyGen avatar video (Q20), 660px square.
            To replace it, save a new square photo (at least 600px) under the same name.
@@ -684,12 +752,12 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 
 </main>
 
-<!-- ===== 08 Start: the short form ===== -->
+<!-- ===== 09 Start: the short form ===== -->
 <section id="start" class="start dark has-watermark">
   <div class="wrap top">
-    <p class="eyebrow">08 · Start here</p>
-    <h2>Do you have a proposition you would like to test?</h2>
-    <p class="intro">Four short questions, about a minute. They shape a free first conversation around your situation, not a generic pitch.</p>
+    <p class="eyebrow">09 · Start here</p>
+    <h2>What decision is in front of your board?</h2>
+    <p class="intro">Four short questions and your contact details, about a minute. They shape a free first conversation around your decision, not a generic pitch.</p>
 
     <div class="faq">
       <div>
@@ -702,7 +770,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
       </div>
       <div>
         <h3>What does it cost?</h3>
-        <p>The first conversation is free. After that, every engagement is scoped and priced in writing before any work begins – no open-ended fees.</p>
+        <p>The first conversation is free. The AI Market Scan is a fixed fee, and every prototype is scoped and priced in writing before any work begins – no open-ended fees.</p>
       </div>
     </div>
 
@@ -731,27 +799,23 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
         </fieldset>
 
         <fieldset class="form-step" data-step="2">
-          <legend><span class="step-count">Question 2 of 4</span>What are your goals?</legend>
-          <p class="hint">Choose any that apply.</p>
+          <legend><span class="step-count">Question 2 of 4</span>Who makes the final decision?</legend>
           <div class="choices">
-          <div class="choice"><input type="checkbox" id="goals0" name="goals" value="Understand AI's impact on our market"><label for="goals0">Understand AI's impact on our market</label></div>
-          <div class="choice"><input type="checkbox" id="goals1" name="goals" value="Test a new AI-enabled product or service"><label for="goals1">Test a new AI-enabled product or service</label></div>
-          <div class="choice"><input type="checkbox" id="goals2" name="goals" value="Change how we reach and serve customers"><label for="goals2">Change how we reach and serve customers</label></div>
-          <div class="choice"><input type="checkbox" id="goals3" name="goals" value="Rethink costs or our operating model"><label for="goals3">Rethink costs or our operating model</label></div>
-          <div class="choice"><input type="checkbox" id="goals4" name="goals" value="Understand our regulatory exposure"><label for="goals4">Understand our regulatory exposure</label></div>
-          <div class="choice"><input type="checkbox" id="goals5" name="goals" value="Assess a proposition before backing it"><label for="goals5">Assess a proposition before backing it</label></div>
+          <div class="choice"><input type="radio" id="decider0" name="decider" value="The board" required><label for="decider0">The board</label></div>
+          <div class="choice"><input type="radio" id="decider1" name="decider" value="CEO or leadership team"><label for="decider1">CEO or leadership team</label></div>
+          <div class="choice"><input type="radio" id="decider2" name="decider" value="Investment committee"><label for="decider2">Investment committee</label></div>
+          <div class="choice"><input type="radio" id="decider3" name="decider" value="Me"><label for="decider3">Me</label></div>
+          <div class="choice"><input type="radio" id="decider4" name="decider" value="Not yet clear"><label for="decider4">Not yet clear</label></div>
           </div>
         </fieldset>
 
         <fieldset class="form-step" data-step="3">
-          <legend><span class="step-count">Question 3 of 4</span>What have you tried so far?</legend>
+          <legend><span class="step-count">Question 3 of 4</span>When does it need to be made?</legend>
           <div class="choices">
-          <div class="choice"><input type="radio" id="tried0" name="tried" value="Nothing yet – we are starting to think about it" required><label for="tried0">Nothing yet – we are starting to think about it</label></div>
-          <div class="choice"><input type="radio" id="tried1" name="tried" value="Internal discussion or workshops"><label for="tried1">Internal discussion or workshops</label></div>
-          <div class="choice"><input type="radio" id="tried2" name="tried" value="Advice from consultants or vendors"><label for="tried2">Advice from consultants or vendors</label></div>
-          <div class="choice"><input type="radio" id="tried3" name="tried" value="Off-the-shelf AI tools in parts of the business"><label for="tried3">Off-the-shelf AI tools in parts of the business</label></div>
-          <div class="choice"><input type="radio" id="tried4" name="tried" value="A pilot that did not deliver"><label for="tried4">A pilot that did not deliver</label></div>
-          <div class="choice"><input type="radio" id="tried5" name="tried" value="A pilot we want to test or scale"><label for="tried5">A pilot we want to test or scale</label></div>
+          <div class="choice"><input type="radio" id="timing0" name="timing" value="Within three months" required><label for="timing0">Within three months</label></div>
+          <div class="choice"><input type="radio" id="timing1" name="timing" value="Within six months"><label for="timing1">Within six months</label></div>
+          <div class="choice"><input type="radio" id="timing2" name="timing" value="Within a year"><label for="timing2">Within a year</label></div>
+          <div class="choice"><input type="radio" id="timing3" name="timing" value="Exploring for now"><label for="timing3">Exploring for now</label></div>
           </div>
         </fieldset>
 
@@ -770,8 +834,9 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
           <div class="fields">
             <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
             <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-            <div class="field wide"><label for="f-org">Organisation</label><input id="f-org" name="organisation" autocomplete="organization"></div>
-            <div class="field wide"><label for="f-note">Anything else? (optional)</label><textarea id="f-note" name="note" rows="3"></textarea></div>
+            <div class="field"><label for="f-org">Organisation</label><input id="f-org" name="organisation" autocomplete="organization" required></div>
+            <div class="field"><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+            <div class="field wide"><label for="f-note">The strategic question or decision you face (optional)</label><textarea id="f-note" name="note" rows="3"></textarea></div>
           </div>
           <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I have read the <a href="privacy.html">privacy notice</a> and agree to be contacted about my enquiry.</span></label>
         </fieldset>
@@ -822,7 +887,7 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
     var s = steps[n], boxes = s.querySelectorAll('input[type=radio],input[type=checkbox]:not([name=consent])');
     if (boxes.length && !s.querySelector('input:checked:not([name=consent])')) { err.textContent = 'Please choose an answer to continue.'; return false; }
     var bad = s.querySelector('input:invalid, textarea:invalid');
-    if (bad) { err.textContent = bad.name === 'consent' ? 'Please confirm you have read the privacy notice.' : 'Please add your name and a valid email address.'; bad.focus(); return false; }
+    if (bad) { err.textContent = bad.name === 'consent' ? 'Please confirm you have read the privacy notice.' : 'Please add your name, a valid email address and your organisation.'; bad.focus(); return false; }
     return true;
   }
   next.addEventListener('click', function () { if (valid(i)) show(i + 1); });
