@@ -435,3 +435,28 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 .waitlist .wl-error { margin-top: 8px; font-size: 14px; font-weight: 500; color: #9A3412; min-height: 1.2em; }
 .waitlist .wl-done { font-size: 16px; font-weight: 500; }
 .about-person .headshot img { width: 260px; height: 260px; }
+
+/* ===== Stance and sourcing grid (AI Market Scan page) ===== */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.mx-figure { margin: 48px 0 0; }
+.mx-scroll { overflow-x: auto; background: #FFFFFF; border: 1px solid var(--rule); padding: 20px 20px 16px; }
+.mx { width: 100%; min-width: 640px; border-collapse: separate; border-spacing: 8px; table-layout: fixed; }
+.mx th, .mx td { text-align: center; vertical-align: middle; }
+.mx thead th { font-family: var(--sans); font-weight: 500; font-size: 16px; color: var(--steel); padding-bottom: 4px; }
+.mx-corner { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); text-align: left !important; }
+.mx tbody th, .mx tfoot th { width: 128px; text-align: left; font-family: var(--sans); font-weight: 500; font-size: 16px; color: var(--flint); }
+.mx th span { display: block; margin-top: 2px; font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--spark-dark); }
+.mx tbody td:not([colspan]) { height: 68px; border-radius: 8px; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+.c-mon { background: var(--paper-deep); color: var(--steel); }
+.c-scan { background: #F7F3EC; color: var(--spark-dark); box-shadow: inset 0 0 0 2px var(--spark); }
+.c-proto { background: var(--spark); color: #FFFFFF; }
+.c-dark { background: var(--flint); color: var(--paper); }
+.c-out { background: #F7F3EC; color: var(--flint); outline: 2px dashed var(--flint); outline-offset: -2px; }
+.mx-x td span { display: block; border-top: 2px solid var(--steel); padding-top: 6px; text-align: left; font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); }
+.c-check { position: relative; text-align: left !important; padding: 16px 20px; border-radius: 8px; background: #FBF1EA; box-shadow: inset 0 0 0 2px var(--spark); font-size: 15px; line-height: 1.5; }
+.c-check strong { font-family: var(--mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--spark-dark); margin-right: 8px; }
+.c-check a { font-weight: 600; white-space: nowrap; }
+.mx-up { position: absolute; left: 62.5%; top: -22px; transform: translateX(-50%); font-family: var(--mono); font-size: 22px; line-height: 1; color: var(--spark); background: #FFFFFF; padding: 0 6px; }
+.mx-figure figcaption { margin-top: 12px; font-size: 15px; color: var(--steel); }
+.mx-hint { display: none; margin-bottom: 8px; font-size: 14px; color: var(--steel); }
+@media (max-width: 700px) { .mx-hint { display: block; } }
