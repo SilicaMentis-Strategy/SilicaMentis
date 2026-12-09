@@ -172,7 +172,24 @@
         <p class="tag">Companion · Forthcoming</p>
         <h3>What Do Customers Value Now?</h3>
         <p>Why value moves as AI changes how customers' needs are met, need by need and in any industry, and what leaders in Ireland should do about it.</p>
-        <p class="more"><a href="white-papers.html">About the papers and their sources</a></p>
+        <p><a href="white-papers.html">About the papers and their sources</a></p>
+        <!-- WAITLIST – Netlify Forms (form name "waitlist"). Submissions: Netlify > Site > Forms.
+             The mailing-list box is a separate, optional opt-in (privacy notice, sections 02, 03 and 06). -->
+        <form class="waitlist" name="waitlist" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website-url" novalidate>
+          <input type="hidden" name="form-name" value="waitlist">
+          <input type="hidden" name="paper" value="What Do Customers Value Now?">
+          <p hidden><label>Leave this empty: <input name="website-url"></label></p>
+          <p class="wl-label">Join the waitlist and get it the day it is published.</p>
+          <div class="wl-row">
+            <input type="text" name="first-name" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+            <input type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required>
+            <button class="button" type="submit">Join</button>
+          </div>
+          <label class="wl-consent"><input type="checkbox" name="waitlist-consent" value="yes" required><span>Email me when the paper is published. I have read the <a href="privacy.html">privacy notice</a>.</span></label>
+          <label class="wl-consent"><input type="checkbox" name="mailing-list" value="yes"><span>Also send me occasional SilicaMentis emails (optional; unsubscribe at any time).</span></label>
+          <p class="wl-error" role="alert" aria-live="polite"></p>
+        </form>
+        <p class="wl-done" hidden tabindex="-1">You're on the list. You'll get an email when the paper is published.</p>
       </article>
     </div>
 
@@ -419,5 +436,22 @@
 })();
 </script>
 
+<script>
+/* Waitlist forms: send to Netlify in the background and confirm in place. */
+(function () {
+  document.querySelectorAll('form.waitlist').forEach(function (f) {
+    var err = f.querySelector('.wl-error'), done = f.nextElementSibling, btn = f.querySelector('button');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault(); err.textContent = '';
+      if (!f.querySelector('[name=first-name]').value.trim() || !f.querySelector('[name=email]').checkValidity() || !f.querySelector('[name=email]').value) { err.textContent = 'Please add your first name and a valid work email.'; return; }
+      if (!f.querySelector('[name=waitlist-consent]').checked) { err.textContent = 'Please tick the first box to join the waitlist.'; return; }
+      btn.disabled = true; btn.textContent = 'Sending…';
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
+        .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; done.focus(); })
+        .catch(function () { btn.disabled = false; btn.textContent = 'Join'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
+    });
+  });
+})();
+</script>
 </body>
 </html>
