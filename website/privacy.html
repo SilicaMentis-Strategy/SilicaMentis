@@ -75,6 +75,23 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--spark); }
 .site-nav .arrow { color: var(--spark); margin-left: 6px; }
 .site-nav .nav-sep { width: 1px; height: 20px; background: #44484D; }
+
+/* Sticky header (matches assets/site.css) */
+html { scroll-padding-top: 96px; }
+.site-header { position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 #3A3D42; }
+.site-nav a.nav-dim { opacity: 0.55; }
+.site-nav a.nav-dim:hover { opacity: 1; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 104px; }
+  .site-header .wrap { padding-top: 10px; padding-bottom: 4px; gap: 4px; }
+  .wordmark svg { width: 28px; height: 28px; }
+  .wordmark-name { font-size: 20px; }
+  .wordmark-sub { display: none; }
+  .site-nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 18px; font-size: 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+              -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { white-space: nowrap; padding: 8px 0; }
+}
 </style>
 <!-- Metricool visit tracker (cookieless). Disclosed in this notice, sections 02, 04 and 08. -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
@@ -95,11 +112,12 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
     </a>
     <nav class="site-nav" aria-label="Main">
       <a href="white-papers.html">White Papers <span class="arrow" aria-hidden="true">→</span></a>
-      <a href="check">Free Strategy Check <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="check">Free Check <span class="arrow" aria-hidden="true">→</span></a>
       <a href="ai-market-scan.html">AI Market Scan <span class="arrow" aria-hidden="true">→</span></a>
       <a href="prototyping.html">Prototyping</a>
       <span class="nav-sep" aria-hidden="true"></span>
       <a href="questions.html">Video Series</a>
+      <a href="vlog.html" class="nav-dim">VLog</a>
       <a href="about.html">About</a>
     </nav>
   </div>
@@ -138,12 +156,12 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
       <h2><span class="n">02</span>What we collect</h2>
       <p>Only what you choose to give us, plus the minimum technical data needed to run the website:</p>
       <ul>
-        <li><strong>AI Strategy Check results you choose to send:</strong> if you ask for your Check result to be sent to Kieran, your name, work email, organisation and a summary of your answers and result. Otherwise your Check answers never leave your browser.</li>
+        <li><strong>Free Check results you choose to send:</strong> if you ask for your Check result to be sent to Kieran, your name, work email, organisation and a summary of your answers and result. Otherwise your Check answers never leave your browser.</li>
         <li><strong>Enquiry form:</strong> your answers to the four questions (your role, who makes the final decision, when it needs to be made, and how we can help), your name, work email, organisation and any note you add.</li>
         <li><strong>Free resources and waitlists:</strong> when you ask for a free resource, such as a board kit, or to be told when a forthcoming white paper is published, your first name and work email so we can send it; any optional answers you give to help us tailor what we send; and whether you have ticked the separate box asking for SilicaMentis emails.</li>
         <li><strong>Correspondence:</strong> emails and notes from any conversation that follows.</li>
         <li><strong>Technical data:</strong> the web host keeps standard server logs (such as IP address, browser type and pages requested) for security and to keep the site running.</li>
-        <li><strong>Visit statistics:</strong> Metricool's visit tracker records page visits on this website (such as pages viewed, referring site, approximate location and device type) so we can see how many people visit and where they come from. It also counts, without identifying anyone, when someone starts or finishes the AI Strategy Check, downloads a paper or joins a waitlist. It does not use cookies – see section 08.</li>
+        <li><strong>Visit statistics:</strong> Metricool's visit tracker records page visits on this website (such as pages viewed, referring site, approximate location and device type) so we can see how many people visit and where they come from. It also counts, without identifying anyone, when someone starts or finishes the free Check, downloads a paper or joins a waitlist. It does not use cookies – see section 08.</li>
       </ul>
       <p>We do not ask for, and ask you not to send, special category data such as health information.</p>
     </section>

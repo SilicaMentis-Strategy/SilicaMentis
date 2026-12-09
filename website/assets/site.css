@@ -483,3 +483,22 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 .qlist h3 { margin-top: 8px; font-size: 22px; line-height: 1.25; }
 .qlist p:last-child { margin-top: 8px; font-size: 15px; }
 .button.social-link[href="#"] { display: none; }
+
+/* ===== Sticky header (all screen sizes) ===== */
+html { scroll-padding-top: 96px; }
+.site-header { position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 #3A3D42; }
+.site-nav a.nav-dim { opacity: 0.55; }
+.site-nav a.nav-dim:hover { opacity: 1; }
+.vlog-empty { font-size: 19px; color: var(--steel); }
+/* Phones: a compact header; the menu becomes one row you can swipe sideways */
+@media (max-width: 760px) {
+  html { scroll-padding-top: 104px; }
+  .site-header .wrap { padding-top: 10px; padding-bottom: 4px; gap: 4px; }
+  .wordmark svg { width: 28px; height: 28px; }
+  .wordmark-name { font-size: 20px; }
+  .wordmark-sub { display: none; }
+  .site-nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 18px; font-size: 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+              -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { white-space: nowrap; padding: 8px 0; }
+}
