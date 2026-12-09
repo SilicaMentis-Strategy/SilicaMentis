@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White papers – SilicaMentis Strategy</title>
+<meta name="description" content="SilicaMentis Strategy white papers on how AI is moving value in markets, with full bibliographies.">
+<link rel="canonical" href="https://silicamentis.eu/white-papers.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://tracker.metricool.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+
+<style>
+:root {
+  --flint: #2A2D31; --flint-deep: #1F2124; --paper: #F2EEE6; --paper-deep: #E6DFD1;
+  --spark: #C6531B; --steel: #555A5F; --steel-light: #B9BDC0; --rule: #CFC7B8;
+  --serif: 'IBM Plex Serif', Georgia, serif; --sans: 'IBM Plex Sans', system-ui, sans-serif; --mono: 'IBM Plex Mono', monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--flint); font-family: var(--sans); font-size: 17px; line-height: 1.65; }
+a { color: var(--flint); } a:hover { color: var(--spark); }
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+
+.site-header { background: var(--flint-deep); color: var(--paper); }
+.site-header .wrap { max-width: 1160px; padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; }
+.wordmark { text-decoration: none; display: flex; align-items: center; gap: 12px; color: var(--paper); }
+.wordmark svg { width: 38px; height: 38px; display: block; }
+.wordmark-text { display: flex; flex-direction: column; line-height: 1; }
+.wordmark-name { font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.wordmark-sub { margin-top: 5px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--steel-light); }
+.back { color: var(--paper); font-size: 15px; text-decoration: none; border-bottom: 2px solid var(--spark); padding-bottom: 2px; }
+
+main { padding: 88px 0 104px; }
+.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--steel); }
+.eyebrow::before { content: ""; width: 28px; height: 3px; background: var(--spark); }
+h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.025em; }
+.updated { margin: 16px 0 0; font-family: var(--mono); font-size: 13px; color: var(--steel); }
+.lead { margin: 28px 0 0; font-size: 19px; }
+
+.contents { margin: 40px 0 0; padding: 24px 28px; background: var(--paper-deep); }
+.contents ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; font-size: 15px; }
+.contents li { margin: 3px 0; break-inside: avoid; }
+
+section { margin-top: 56px; scroll-margin-top: 24px; }
+h2 { margin: 0; padding-top: 16px; border-top: 2px solid var(--flint); font-family: var(--serif); font-weight: 600; font-size: 28px; line-height: 1.2; }
+h2 .n { font-family: var(--mono); font-size: 15px; color: var(--spark); margin-right: 10px; }
+h3 { margin: 24px 0 0; font-family: var(--serif); font-weight: 600; font-size: 20px; }
+p, ul { margin: 14px 0 0; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+table { margin: 18px 0 0; width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); }
+.table-wrap { overflow-x: auto; }
+.callout { margin-top: 20px; padding: 20px 24px; background: var(--flint); color: var(--paper); }
+.callout a { color: var(--paper); }
+
+.site-footer { background: var(--flint-deep); color: var(--steel-light); font-size: 14px; }
+.site-footer .wrap { max-width: 1160px; padding-top: 24px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.site-footer a { color: var(--steel-light); }
+
+.paper { margin-top: 20px; padding: 24px 28px; background: var(--paper-deep); }
+.paper h3 { margin-top: 0; }
+.status { font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--spark); }
+.refs { padding-left: 0; list-style: none; font-size: 15px; }
+.refs li { margin: 10px 0; padding-left: 24px; text-indent: -24px; }
+@media (max-width: 600px) { .contents ol { columns: 1; } }
+</style>
+<!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="wordmark">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <rect x="12.5" y="52.5" width="55" height="55" fill="none" stroke="#6F757A" stroke-width="6"/>
+        <rect x="32.5" y="32.5" width="55" height="55" fill="none" stroke="#1F2124" stroke-width="13"/>
+        <rect x="32.5" y="32.5" width="55" height="55" fill="none" stroke="#F2EEE6" stroke-width="6"/>
+        <rect x="45" y="5" width="70" height="70" fill="#1F2124"/>
+        <rect x="50" y="10" width="60" height="60" fill="#C6531B"/>
+      </svg>
+      <span class="wordmark-text"><span class="wordmark-name">SilicaMentis</span><span class="wordmark-sub">Strategy</span></span>
+    </a>
+    <a class="back" href="index.html">Back to the site</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="eyebrow">White papers</p>
+    <h1>How AI is moving value</h1>
+    <p class="updated">Last updated: 9 December 2026</p>
+    <p class="lead">SilicaMentis Strategy publishes white papers for boards and senior managers on how AI is changing where value sits in their markets, and what to do about it. Each paper’s full list of sources is set out below.</p>
+
+    <section id="papers">
+      <h2><span class="n">01</span>The papers</h2>
+      <div class="paper">
+        <p class="status">Read first</p>
+        <h3>The AI Anticipation Loop</h3>
+        <p>How social, messaging and AI channels are moving value away from aggregation websites. The paper shows where value is migrating: upstream, before the need, and downstream, after the sale. Drawn from research commissioned by an early-stage investor and tested across the UK and Ireland in 2026.</p>
+        <p>To request a copy, email <a href="mailto:kieran@silicamentis.eu?subject=The%20AI%20Anticipation%20Loop">kieran@silicamentis.eu</a>.</p>
+      </div>
+      <div class="paper">
+        <p class="status">Forthcoming</p>
+        <h3>When Information Is Free, What Do Customers Value?</h3>
+        <p>Why value is moving as AI changes how customers’ needs are met, and what leaders in Ireland should do about it. The companion paper explains why the migration happens, need by need, across any industry.</p>
+      </div>
+    </section>
+
+    <section id="sources">
+      <h2><span class="n">02</span>Sources</h2>
+      <p>Sources are listed by paper, in alphabetical order. Links were checked when each paper was published.</p>
+
+      <h3 id="sources-loop">The AI Anticipation Loop</h3>
+      <ul class="refs">
+        <li>DataReportal (2025). <a href="https://datareportal.com/reports/digital-2025-ireland"><em>Digital 2025: Ireland</em></a>. We Are Social and Meltwater.</li>
+        <li>McKinsey &amp; Company (2026, January). <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-automation-curve-in-agentic-commerce"><em>The automation curve in agentic commerce</em></a>. QuantumBlack, AI by McKinsey.</li>
+        <li>Meta (2026, 12 March). <a href="https://about.fb.com/news/2026/03/facebook-marketplace-new-meta-ai-tools-make-selling-faster-and-easier/"><em>Facebook Marketplace’s new Meta AI tools make selling faster and easier</em></a>. Meta Newsroom.</li>
+        <li>NielsenIQ (2025). <a href="https://nielseniq.com/global/en/landing-page/campaign-landing-page/2024-tiktok-shop"><em>Tapping into the power of TikTok Shop</em></a>.</li>
+        <li>Ofcom (2025, 10 December). <a href="https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/online-nation/"><em>Online Nation 2025</em></a>.</li>
+        <li>Sprout Social (2025, 29 May). <a href="https://sproutsocial.com/insights/press/new-research-from-sprout-social-finds-social-media-is-the-top-place-gen-z-turns-to-for-search-surpassing-traditional-search-engines/"><em>New research from Sprout Social finds social media is the top place Gen Z turns to for search</em></a>. Q2 2025 Pulse Survey.</li>
+        <li>The Register (2025, 4 December). <a href="https://www.theregister.com/2025/12/04/eu_probes_meta_whatsapp_ai/"><em>EU probes Meta after WhatsApp kicked rival AIs off platform</em></a>.</li>
+        <li>TikTok Newsroom (2025, 31 March). <a href="https://newsroom.tiktok.com/discover-tiktok-shop?lang=en-GB"><em>TikTok Shop: the future of shopping fuelled by discovery e-commerce</em></a>.</li>
+        <li>YouTube (2025). <a href="https://blog.youtube/news-and-events/earn-more-with-brand-partnerships/"><em>Made on YouTube 2025: brand partnerships and YouTube Shopping</em></a>. YouTube Official Blog.</li>
+      </ul>
+
+      <h3 id="sources-value">When Information Is Free, What Do Customers Value?</h3>
+      <ul class="refs">
+        <li>Agrawal, A., Gans, J. and Goldfarb, A. (2018). <a href="https://www.nber.org/papers/w24626"><em>Exploring the impact of artificial intelligence: prediction versus judgment</em></a>. NBER Working Paper 24626.</li>
+        <li>Akerlof, G. A. (1970). The market for “lemons”: quality uncertainty and the market mechanism. <em>Quarterly Journal of Economics</em>, 84(3).</li>
+        <li>Brynjolfsson, E., Chandar, B. and Chen, R. (2026, revised August). <a href="https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"><em>Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence</em></a>. Stanford Digital Economy Lab.</li>
+        <li>Brynjolfsson, E., Li, D. and Raymond, L. (2025). <a href="https://www.nber.org/papers/w31161"><em>Generative AI at work</em></a>. NBER Working Paper 31161; <em>Quarterly Journal of Economics</em>.</li>
+        <li>Central Statistics Office (2025). <a href="https://www.cso.ie/en/releasesandpublications/ep/p-isshdcb/householddigitalconsumerbehaviour2025/generativeai"><em>Household Digital Consumer Behaviour 2025: Generative AI</em></a>.</li>
+        <li>Central Statistics Office (2025). <a href="https://www.cso.ie/en/releasesandpublications/ep/p-isse/informationsocietystatistics-enterprises2025/artificialintelligence"><em>Information Society Statistics – Enterprises 2025: Artificial Intelligence</em></a>.</li>
+        <li>Central Statistics Office (2026). <a href="https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/"><em>Data Centres Metered Electricity Consumption 2025</em></a>.</li>
+        <li>Deci, E. L. and Ryan, R. M. (2000). The “what” and “why” of goal pursuits: human needs and the self-determination of behavior. <em>Psychological Inquiry</em>, 11(4).</li>
+        <li>Department of Enterprise, Tourism and Employment (2026, October). <a href="https://enterprise.gov.ie/en/publications/publication-files/a-sectoral-study-on-ai-in-enterprise-in-ireland.pdf"><em>A sectoral study on AI in enterprise in Ireland</em></a>. Prepared by Accenture.</li>
+        <li>Department of Finance (2024). <a href="https://www.gov.ie/en/publication/d03f1-potential-impact-of-artificial-intelligence-on-irelands-labour-market/"><em>Potential impact of artificial intelligence on Ireland’s labour market</em></a>.</li>
+        <li>Eolas Magazine (2026). <a href="https://www.eolasmagazine.ie/?p=47458">report on the <em>Digital News Report Ireland 2026</em></a> (Coimisiún na Meán and DCU FuJo).</li>
+        <li>Irish Examiner (2025). <a href="https://www.irishexaminer.com/news/arid-41755020.html">report on the CSO’s 2025 survey of generative AI use</a>.</li>
+        <li>Irish Times (2026, 8 February). <a href="https://www.irishtimes.com/business/2026/02/08/are-irish-companies-artificial-intelligence-sceptics"><em>Are Irish companies artificial intelligence sceptics?</em></a></li>
+        <li>Irish Fiscal Advisory Council (2026, February). <a href="https://www.fiscalcouncil.ie/?p=11336"><em>More concentration, more risk</em></a>.</li>
+        <li>Kano, N., Seraku, N., Takahashi, F. and Tsuji, S. (1984). Attractive quality and must-be quality. <em>Journal of the Japanese Society for Quality Control</em>, 14(2).</li>
+        <li>Kenrick, D. T., Griskevicius, V., Neuberg, S. L. and Schaller, M. (2010). Renovating the pyramid of needs. <em>Perspectives on Psychological Science</em>, 5(3).</li>
+        <li>Max-Neef, M. A. (1991). <em>Human Scale Development: Conception, Application and Further Reflections</em>. Apex Press.</li>
+        <li>Pirolli, P. and Card, S. (1999). Information foraging. <em>Psychological Review</em>, 106(4).</li>
+        <li>RTÉ (2026, 18 February). <a href="https://www.rte.ie/news/ireland/2026/0218/1559006-ai-jobs-ireland">report on the Department of Finance’s Economic Insights, February 2026</a>.</li>
+        <li>RTÉ (2024, 11 June). <a href="https://www.rte.ie/news/business/2024/0611/1454194-almost-a-third-of-jobs-could-be-negatively-impacted-by-ai"><em>Almost a third of jobs could be negatively impacted by AI</em></a>.</li>
+        <li>Rumelt, R. P. (2022). <em>The Crux: How Leaders Become Strategists</em>. Profile Books.</li>
+        <li>Search Engine Land (2026). <a href="https://searchengineland.com/guide/chatgpt-stats"><em>ChatGPT statistics</em></a>.</li>
+        <li>Spence, M. (1973). Job market signaling. <em>Quarterly Journal of Economics</em>, 87(3).</li>
+        <li>Stanford HAI (2025). <a href="https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts"><em>AI Index 2025: state of AI in 10 charts</em></a>.</li>
+        <li>TechCrunch (2026, 27 February). <a href="https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users"><em>ChatGPT reaches 900M weekly active users</em></a>.</li>
+        <li>The Next Web (2026). <a href="https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target"><em>OpenAI hit its billion-user goal</em></a>.</li>
+        <li>Zahavi, A. (1975). Mate selection: a selection for a handicap. <em>Journal of Theoretical Biology</em>, 53(1).</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Kieran Hanrahan 2026</span>
+    <a href="index.html">silicamentis.eu</a>
+  </div>
+</footer>
+
+</body>
+</html>
