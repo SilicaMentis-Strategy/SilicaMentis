@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Strategy Check – SilicaMentis Strategy</title>
+<meta name="description" content="A free, four-minute check of where AI is putting your business at risk across the customer journey: before the need, during the purchase and after the sale.">
+<!-- Kept out of search engines until Kieran decides to launch Part 1. Remove this line to launch. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://silicamentis.eu/check">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://tracker.metricool.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+
+<style>
+:root {
+  --flint: #2A2D31; --flint-deep: #1F2124; --paper: #F2EEE6; --paper-deep: #E6DFD1;
+  --spark: #C6531B; --steel: #555A5F; --steel-light: #B9BDC0; --rule: #CFC7B8;
+  --low: #6F8F72; --mid: #C99A3B;
+  --serif: 'IBM Plex Serif', Georgia, serif; --sans: 'IBM Plex Sans', system-ui, sans-serif; --mono: 'IBM Plex Mono', monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--flint); font-family: var(--sans); font-size: 17px; line-height: 1.65; }
+a { color: var(--flint); } a:hover { color: var(--spark); }
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+[hidden] { display: none !important; }
+
+.site-header { background: var(--flint-deep); color: var(--paper); }
+.site-header .wrap { max-width: 1160px; padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; }
+.wordmark { text-decoration: none; display: flex; align-items: center; gap: 12px; color: var(--paper); }
+.wordmark svg { width: 38px; height: 38px; display: block; }
+.wordmark-text { display: flex; flex-direction: column; line-height: 1; }
+.wordmark-name { font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.wordmark-sub { margin-top: 5px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--steel-light); }
+.back { color: var(--paper); font-size: 15px; text-decoration: none; border-bottom: 2px solid var(--spark); padding-bottom: 2px; }
+
+main { padding: 72px 0 104px; min-height: 70vh; }
+.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 18px; font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--steel); }
+.eyebrow::before { content: ""; width: 28px; height: 3px; background: var(--spark); }
+h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -0.025em; }
+h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.2; letter-spacing: -0.01em; }
+h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.3; }
+p { margin: 14px 0 0; }
+.lead { margin-top: 24px; font-size: 19px; }
+.small { font-size: 14px; color: var(--steel); }
+
+.btn { display: inline-block; font: 600 16px/1 var(--sans); padding: 16px 26px; border: 2px solid var(--flint); background: var(--flint); color: var(--paper); cursor: pointer; text-decoration: none; }
+.btn:hover { background: var(--spark); border-color: var(--spark); color: #fff; }
+.btn.ghost { background: transparent; color: var(--flint); }
+.btn.ghost:hover { background: var(--flint); color: var(--paper); border-color: var(--flint); }
+.btn:focus-visible, .opt:focus-visible, .linkbtn:focus-visible { outline: 3px solid var(--spark); outline-offset: 2px; }
+.linkbtn { background: none; border: 0; padding: 0; font: 500 15px var(--sans); color: var(--steel); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.linkbtn:hover { color: var(--spark); }
+
+.points { margin: 32px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.points li { background: var(--paper-deep); padding: 18px 20px; font-size: 15px; }
+.points b { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--spark); margin-bottom: 6px; }
+.start-row { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+
+/* Loop figure */
+.loopfig { margin: 36px 0 0; background: #fff; padding: 12px; }
+.loopfig img { display: block; width: 100%; height: auto; }
+.loopfig figcaption { margin-top: 8px; font-size: 14px; font-style: italic; color: var(--steel); }
+
+/* Question screen */
+.progress { height: 4px; background: var(--rule); margin-bottom: 28px; }
+.progress span { display: block; height: 100%; width: 0; background: var(--spark); transition: width .25s; }
+.qmeta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); margin-bottom: 14px; }
+.qmeta .phase { color: var(--spark); }
+.qtext { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 3vw, 28px); line-height: 1.3; }
+.qhint { margin-top: 10px; color: var(--steel); font-size: 15px; }
+.opts { margin-top: 28px; display: grid; grid-template-columns: 5fr 1fr; gap: 16px; }
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.opt { position: relative; text-align: left; font: 500 15px/1.3 var(--sans); padding: 34px 12px 14px; background: #fff; color: var(--flint); border: 2px solid var(--rule); cursor: pointer; min-height: 96px; }
+.opt .n { position: absolute; top: 10px; left: 12px; font-family: var(--mono); font-size: 12px; color: var(--steel); }
+.opt:hover { border-color: var(--flint); }
+.opt[aria-pressed="true"] { background: var(--flint); color: var(--paper); border-color: var(--flint); }
+.opt[aria-pressed="true"] .n { color: var(--steel-light); }
+.opt.dk { background: var(--paper-deep); border-style: dashed; border-color: var(--steel-light); color: var(--steel); }
+.opt.dk:hover { border-color: var(--steel); }
+.opt.dk[aria-pressed="true"] { background: var(--steel); color: #fff; border-style: solid; border-color: var(--steel); }
+.nav-row { margin-top: 36px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.yesno { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+.yesno .opt { min-height: 0; padding: 16px 28px; font-size: 16px; }
+
+/* Results */
+.summary { margin-top: 28px; padding: 24px 28px; background: var(--flint); color: var(--paper); }
+.summary h2 { color: var(--paper); font-size: clamp(22px, 3vw, 28px); }
+.summary p { color: var(--paper); }
+.phases { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.card { background: #fff; border-top: 5px solid var(--rule); padding: 18px 20px 20px; }
+.card.low { border-top-color: var(--low); } .card.moderate { border-top-color: var(--mid); } .card.high { border-top-color: var(--spark); }
+.card .k { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); }
+.card .lvl { margin-top: 6px; font-family: var(--serif); font-weight: 600; font-size: 24px; }
+.card.high .lvl { color: var(--spark); }
+.bar { margin-top: 10px; height: 8px; background: var(--paper-deep); }
+.bar span { display: block; height: 100%; background: var(--steel); }
+.card.low .bar span { background: var(--low); } .card.moderate .bar span { background: var(--mid); } .card.high .bar span { background: var(--spark); }
+.card p { font-size: 15px; }
+.card .flag { margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--spark); }
+.block { margin-top: 36px; padding-top: 18px; border-top: 2px solid var(--flint); }
+.quote { margin-top: 14px; padding: 16px 20px; background: var(--paper-deep); border-left: 4px solid var(--spark); font-size: 17px; }
+.answers { margin-top: 14px; width: 100%; border-collapse: collapse; font-size: 14px; }
+.answers th, .answers td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+.answers th { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); }
+.next { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.next > div { background: var(--paper-deep); padding: 18px 20px; font-size: 15px; }
+.next h3 { font-size: 18px; }
+.next .k { margin: 0 0 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--spark); }
+.boardq { font-family: var(--serif); font-weight: 600; font-size: clamp(20px, 2.6vw, 24px); line-height: 1.35; }
+.cta { margin-top: 40px; padding: 32px 32px 36px; background: var(--flint-deep); color: var(--paper); }
+.cta h2 { color: var(--paper); font-size: clamp(22px, 3vw, 30px); }
+.cta p { color: var(--steel-light); }
+.btn.spark { background: var(--spark); border-color: var(--spark); color: #fff; margin-top: 8px; }
+.btn.spark:hover { background: var(--paper); border-color: var(--paper); color: var(--flint); }
+.actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+.site-footer { background: var(--flint-deep); color: var(--steel-light); font-size: 14px; }
+.site-footer .wrap { max-width: 1160px; padding-top: 24px; padding-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+.site-footer a { color: var(--steel-light); }
+
+@media (max-width: 720px) {
+  .points, .phases, .next { grid-template-columns: 1fr; }
+  .opts, .scale { grid-template-columns: 1fr; }
+  .opts { gap: 8px; }
+  .opt { min-height: 0; padding: 14px 14px 14px 44px; }
+  .opt .n { top: 15px; }
+}
+@media print {
+  .site-header, .site-footer, .actions, .no-print { display: none !important; }
+  body { background: #fff; font-size: 12pt; }
+  main { padding: 0; }
+  .summary { background: #fff; color: var(--flint); border: 2px solid var(--flint); }
+  .summary h2, .summary p { color: var(--flint); }
+  .card, .quote, .next > div { break-inside: avoid; }
+}
+</style>
+<!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="wordmark">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <rect x="12.5" y="52.5" width="55" height="55" fill="none" stroke="#6F757A" stroke-width="6"/>
+        <rect x="32.5" y="32.5" width="55" height="55" fill="none" stroke="#1F2124" stroke-width="13"/>
+        <rect x="32.5" y="32.5" width="55" height="55" fill="none" stroke="#F2EEE6" stroke-width="6"/>
+        <rect x="45" y="5" width="70" height="70" fill="#1F2124"/>
+        <rect x="50" y="10" width="60" height="60" fill="#C6531B"/>
+      </svg>
+      <span class="wordmark-text"><span class="wordmark-name">SilicaMentis</span><span class="wordmark-sub">Strategy</span></span>
+    </a>
+    <a class="back" href="index.html">Back to the site</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" id="app" aria-live="polite">
+
+    <!-- 1. Intro -->
+    <section id="s-intro">
+      <p class="eyebrow">The AI Strategy Check · Part 1</p>
+      <h1>Who owns your customer now?</h1>
+      <p class="lead">AI assistants, platforms and communities are taking the moments that matter in the customer journey: before the need is voiced, while the customer compares, and after the sale. This free check shows where your business is exposed, phase by phase.</p>
+      <figure class="loopfig">
+        <img src="assets/anticipation-loop.png" width="1600" height="800" alt="The Anticipation Loop in three phases: before the need (−2 anticipate, −1 prompt), during the squeezed middle (0 discover, 1 consider, 2 transact) and after the sale (3 use, 4 renew), with renew feeding back to anticipate">
+        <figcaption>The Anticipation Loop: value is moving to the stages before the need and after the sale.</figcaption>
+      </figure>
+      <ul class="points">
+        <li><b>About 4 minutes</b>Seven questions for any business, and four more if you run a marketplace or sell to consumers.</li>
+        <li><b>Your result now</b>Your exposure in each phase of the loop, your biggest single risk and any blind spots, on screen.</li>
+        <li><b>Private</b>No email and no sign-up. Your answers stay in your browser and are not sent to us.</li>
+      </ul>
+      <div class="start-row">
+        <button class="btn" id="go">Start the check</button>
+        <span class="small">Based on the white paper <a href="white-papers.html"><em>Who Owns the Customer Now?</em></a></span>
+      </div>
+    </section>
+
+    <!-- 2. Screen question -->
+    <section id="s-screen" hidden>
+      <div class="progress"><span style="width:4%"></span></div>
+      <div class="qmeta"><span>First, one question about your business</span></div>
+      <p class="qtext" id="screen-q" tabindex="-1">Do you run a marketplace, or sell directly to consumers?</p>
+      <p class="qhint">If yes, we add four questions on the social, video and messaging channels that bite hardest in those markets.</p>
+      <div class="yesno">
+        <button class="opt" data-screen="yes">Yes</button>
+        <button class="opt" data-screen="no">No</button>
+      </div>
+      <div class="nav-row"><button class="linkbtn" id="screen-back">Back</button><span></span></div>
+    </section>
+
+    <!-- 3. Questions -->
+    <section id="s-q" hidden>
+      <div class="progress"><span id="prog"></span></div>
+      <div class="qmeta"><span class="phase" id="q-phase"></span><span id="q-count"></span></div>
+      <p class="qtext" id="q-text" tabindex="-1"></p>
+      <p class="qhint" id="q-hint"></p>
+      <div class="opts" role="group" aria-label="Your answer"><div class="scale" id="opts"></div><button class="opt dk" id="dk" aria-pressed="false"><span class="n">?</span>Don’t know</button></div>
+      <div class="nav-row">
+        <button class="linkbtn" id="q-back">Back</button>
+        <span class="small">3 is the neutral middle. Choose “Don’t know” if you are not sure.</span>
+      </div>
+    </section>
+
+    <!-- 4. Result -->
+    <section id="s-result" hidden>
+      <p class="eyebrow">Your result · The AI Strategy Check, Part 1</p>
+      <h1 id="r-title" tabindex="-1">Where your business is exposed</h1>
+      <div class="summary"><h2 id="r-headline"></h2><p id="r-summary"></p></div>
+      <div class="phases" id="r-phases"></div>
+
+      <div class="block" id="r-top-block">
+        <h3>Your biggest single exposure</h3>
+        <div class="quote" id="r-top"></div>
+      </div>
+
+      <div class="block" id="r-blind-block">
+        <h3>Blind spots</h3>
+        <p id="r-blind"></p>
+      </div>
+
+      <div class="block" id="r-channel-block">
+        <h3>The channels to watch</h3>
+        <p id="r-channel"></p>
+      </div>
+
+      <div class="block">
+        <h3>The question for your board</h3>
+        <p class="boardq" id="r-boardq"></p>
+        <p>Value is moving upstream and downstream of the traditional customer journey. Whoever predicts the need first, or holds the relationship after the sale, captures it. For each exposed phase you can build, buy, partner, or Wait &amp; See. A Wait &amp; See strategy needs an owner, a date, a trigger and a plan; without them, it is drift.</p>
+      </div>
+
+      <div class="cta no-print">
+        <h2>Most businesses find out where they are exposed when demand goes missing. You now know where to look.</h2>
+        <p>Talk your result through with Kieran Hanrahan in a free 30-minute conversation: what it means for your business, and the first move worth making.</p>
+        <p><a class="btn spark" id="mail" href="mailto:kieran@silicamentis.eu">Book a free conversation</a></p>
+      </div>
+
+      <div class="block no-print">
+        <h3>Read the thinking behind it</h3>
+        <div class="next">
+          <div><p class="k">Where value is moving</p><h3>Who Owns the Customer Now?</h3><p><a href="white-papers.html">The white papers</a></p></div>
+          <div><p class="k">Why it moves</p><h3>What Do Customers Value Now?</h3><p><a href="white-papers.html">The white papers</a></p></div>
+          <div><p class="k">Coming next</p><h3>The full Check</h3><p>Customer needs, where you stand and how ready you are, with a branded report by email.</p></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Your answers</h3>
+        <div style="overflow-x:auto"><table class="answers" id="r-answers"></table></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="print">Save or print your result</button>
+        <button class="btn ghost" id="redo">Start again</button>
+      </div>
+      <p class="small">Your answers are not stored or sent anywhere. Closing this page clears them. Scoring: each answer scores 0 to 100; a phase averages its answered questions, and reads low below 35, moderate from 35 to 65 and high above 65. “Don’t know” is not scored.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© Kieran Hanrahan 2026</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="index.html">silicamentis.eu</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var SCALES = {
+    likelihood: ["Very unlikely", "Unlikely", "Neither likely nor unlikely", "Likely", "Very likely"],
+    agreement:  ["Strongly disagree", "Disagree", "Neither agree nor disagree", "Agree", "Strongly agree"],
+    holds:      ["Entirely us", "Mostly us", "Shared equally", "Mostly an intermediary or platform", "Entirely an intermediary or platform"],
+    ease:       ["Very difficult", "Difficult", "Neither easy nor difficult", "Easy", "Very easy"],
+    frequency:  ["Never", "Rarely", "Sometimes", "Often", "Always"]
+  };
+
+  var PHASES = {
+    before: { name: "Before the need", stages: "−2 Anticipate, −1 Prompt",
+      high: "Others are reaching your customers before they reach you. Value is moving upstream, to whoever predicts or shapes the need first.",
+      moderate: "Some of your customers’ needs are being predicted or shaped before they reach you. Watch who is getting there first.",
+      low: "Your customers still come to you when the need arises. Keep checking: prediction is moving fast." },
+    during: { name: "During the purchase", stages: "0 Discover, 1 Consider, 2 Transact",
+      high: "You are in the squeezed middle. AI assistants and agents can compare, choose and buy without you, and the margin you earn for helping customers decide is at risk.",
+      moderate: "AI assistants are starting to sit between you and your customers as they compare and buy. Make sure they can see and recommend you.",
+      low: "Customers still choose and buy through you. AI assistants are not yet doing that work for them." },
+    after: { name: "After the sale", stages: "3 Use, 4 Renew",
+      high: "The relationship that drives the next purchase is held elsewhere, or is easy to break. Value is moving downstream, to whoever holds the customer after the sale.",
+      moderate: "You hold part of the relationship after the sale, but not all of it, and switching is getting easier.",
+      low: "You hold the relationship and the usage data after the sale. That is where value is moving: protect it." }
+  };
+
+  var Q = [
+    { id: "1", phase: "before", stage: "−2 Anticipate", scale: "likelihood",
+      text: "How likely is it that someone else – a platform, a device, a supplier or the customer’s own AI assistant – could predict when your customers will next need you, before they contact you, within three years?",
+      risk: "Someone else could predict when your customers next need you, before they contact you." },
+    { id: "2", phase: "before", stage: "−1 Prompt", scale: "agreement",
+      text: "“Demand in our market is increasingly shaped by content, creators or communities we don’t control.”",
+      hint: "How far do you agree?",
+      risk: "Demand in your market is shaped by content, creators or communities you don’t control." },
+    { id: "A", phase: "before", stage: "−1 Prompt", scale: "agreement", channel: true, ch: "TikTok and Instagram",
+      text: "“Our product could sell itself in a 30-second video, at a price people buy on impulse.”",
+      hint: "How far do you agree?",
+      risk: "Your product could sell itself in a short video at an impulse price: social platforms can create the demand and take the sale in the same session." },
+    { id: "3", phase: "during", stage: "0 Discover to 1 Consider", scale: "likelihood",
+      text: "How likely is it that, within three years, an AI assistant could compare your offer with competitors’ and recommend one, without the customer visiting your website?",
+      risk: "An AI assistant could compare your offer with competitors’ and recommend one, without the customer ever visiting your website." },
+    { id: "4", phase: "during", stage: "1 Consider", scale: "agreement",
+      text: "“Part of our margin depends on customers not being able to compare our price, terms or quality easily.”",
+      hint: "How far do you agree?",
+      risk: "Part of your margin depends on customers not being able to compare you easily – and AI assistants make comparison easy." },
+    { id: "B", phase: "during", stage: "1 Consider", scale: "agreement", channel: true, ch: "YouTube",
+      text: "“Our buyers research for weeks, watching reviews, before they shortlist.”",
+      hint: "How far do you agree?",
+      risk: "Your buyers form their shortlist from reviews and video long before they reach you." },
+    { id: "5", phase: "during", stage: "2 Transact", scale: "likelihood",
+      text: "How likely is it that, within three years, an AI agent could complete the purchase for your customer?",
+      risk: "An AI agent could complete the purchase for your customer." },
+    { id: "C", phase: "during", stage: "0 Discover to 2 Transact", scale: "agreement", channel: true, ch: "Facebook Marketplace and enthusiast groups",
+      text: "“There is a strong private-sale or enthusiast community around our market.”",
+      hint: "How far do you agree?",
+      risk: "A strong private-sale or enthusiast community sits around your market, and AI now makes private listings look professional." },
+    { id: "6", phase: "after", stage: "3 Use", scale: "holds",
+      text: "After the sale, who holds the customer relationship and usage data?",
+      risk: "After the sale, the customer relationship and usage data sit mostly with an intermediary or platform." },
+    { id: "7", phase: "after", stage: "4 Renew", scale: "ease",
+      text: "How easily could a customer, or their AI assistant, switch away from you?",
+      risk: "A customer, or their AI assistant, could easily switch away from you." },
+    { id: "D", phase: "after", stage: "4 Renew", scale: "frequency", channel: true, ch: "WhatsApp and direct messaging",
+      text: "How often do buyers come back to the same supplier for the next purchase?",
+      risk: "Your buyers come back to the same supplier, so whoever runs the direct conversation after the sale – on WhatsApp or elsewhere – holds the repeat purchase." }
+  ];
+
+  var state = { channel: null, list: [], i: 0, a: {} };
+  var $ = function (id) { return document.getElementById(id); };
+  var src = (new URLSearchParams(location.search).get("src") || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 40);
+
+  function show(id) {
+    ["s-intro", "s-screen", "s-q", "s-result"].forEach(function (s) { $(s).hidden = (s !== id); });
+    window.scrollTo(0, 0);
+  }
+
+  function buildList() {
+    state.list = Q.filter(function (q) { return !q.channel || state.channel; });
+  }
+
+  function renderQ() {
+    var q = state.list[state.i], n = state.list.length;
+    $("prog").style.width = Math.round(100 * (state.i + 1) / (n + 1)) + "%";
+    $("q-phase").textContent = PHASES[q.phase].name + " · " + q.stage;
+    $("q-count").textContent = "Question " + (state.i + 1) + " of " + n;
+    $("q-text").textContent = q.text;
+    $("q-hint").textContent = q.hint || "";
+    $("q-hint").hidden = !q.hint;
+    var cur = state.a[q.id];
+    var box = $("opts");
+    box.innerHTML = "";
+    SCALES[q.scale].forEach(function (label, k) {
+      var b = document.createElement("button");
+      b.className = "opt";
+      b.setAttribute("aria-pressed", cur === k + 1 ? "true" : "false");
+      b.innerHTML = '<span class="n">' + (k + 1) + "</span>";
+      b.appendChild(document.createTextNode(label));
+      b.addEventListener("click", function () { answer(k + 1); });
+      box.appendChild(b);
+    });
+    $("dk").setAttribute("aria-pressed", cur === 0 ? "true" : "false");
+    $("q-text").focus({ preventScroll: true });
+  }
+
+  function answer(v) {
+    state.a[state.list[state.i].id] = v;          // 0 = Don't know, 1..5 = scale point
+    renderQ();
+    setTimeout(function () {
+      if (state.i < state.list.length - 1) { state.i++; renderQ(); }
+      else { renderResult(); }
+    }, 180);
+  }
+
+  function score(v) { return (v - 1) * 25; }       // 1..5 -> 0, 25, 50, 75, 100
+  function level(avg) { return avg === null ? "none" : avg < 35 ? "low" : avg <= 65 ? "moderate" : "high"; }
+  var LEVEL_NAME = { low: "Low", moderate: "Moderate", high: "High", none: "Not scored" };
+
+  function phaseOf(key) {
+    var qs = state.list.filter(function (q) { return q.phase === key; });
+    var scored = [], dk = 0;
+    qs.forEach(function (q) { var v = state.a[q.id]; if (v === 0) dk++; else if (v) scored.push(score(v)); });
+    var avg = scored.length ? scored.reduce(function (s, x) { return s + x; }, 0) / scored.length : null;
+    return { key: key, avg: avg, level: level(avg), dk: dk, n: qs.length };
+  }
+
+  function joinNames(arr) {
+    if (arr.length < 2) return arr.join("");
+    return arr.slice(0, -1).join(", ") + " and " + arr[arr.length - 1];
+  }
+
+  function renderResult() {
+    var ps = ["before", "during", "after"].map(phaseOf);
+    var highs = ps.filter(function (p) { return p.level === "high"; });
+    var mods = ps.filter(function (p) { return p.level === "moderate"; });
+    var none = ps.filter(function (p) { return p.level === "none"; });
+    var names = function (arr) { return arr.map(function (p) { return PHASES[p.key].name.toLowerCase(); }); };
+
+    // Headline and summary
+    var h, s;
+    if (none.length === 3) {
+      h = "Too many unknowns to score";
+      s = "You answered “Don’t know” to every question. That is itself a finding: the risk may already be there, unseen. Find out how your customers are discovering, choosing and staying with you before you decide anything else.";
+    } else if (highs.length >= 2) {
+      h = "High exposure in " + highs.length + " of 3 phases";
+      s = "High scores " + joinNames(names(highs)) + " put you in the most exposed position. One response will not cover it: run a portfolio, one move per phase, each with an owner and its own measure, and treat it as a board-level strategic issue now.";
+    } else if (highs.length === 1) {
+      h = "High exposure " + PHASES[highs[0].key].name.toLowerCase();
+      s = PHASES[highs[0].key].high + " Concentrate your first response there" + (mods.length ? ", and watch " + joinNames(names(mods)) + "." : ".");
+    } else if (mods.length) {
+      h = "Moderate exposure";
+      s = "Nothing scores high yet, but you are exposed " + joinNames(names(mods)) + ". This is the time to plan, while you still have choices.";
+    } else {
+      h = "Low exposure today";
+      s = "Your customers still come to you, choose through you and stay with you. That can change quickly as AI assistants and agents improve. Ask these questions again in six to twelve months.";
+    }
+    $("r-headline").textContent = h;
+    $("r-summary").textContent = s;
+
+    // Phase cards
+    var box = $("r-phases");
+    box.innerHTML = "";
+    ps.forEach(function (p) {
+      var ph = PHASES[p.key];
+      var c = document.createElement("div");
+      c.className = "card " + p.level;
+      var text = p.level === "none" ? "Every answer here was “Don’t know”." : ph[p.level];
+      c.innerHTML = '<div class="k"></div><div class="lvl"></div><div class="bar"><span></span></div><p></p>';
+      c.querySelector(".k").textContent = ph.name + " · " + ph.stages;
+      c.querySelector(".lvl").textContent = LEVEL_NAME[p.level] + (p.avg === null ? "" : " · " + Math.round(p.avg));
+      c.querySelector(".bar span").style.width = (p.avg === null ? 0 : Math.max(3, p.avg)) + "%";
+      c.querySelector("p").textContent = text;
+      if (p.dk >= 2) {
+        var f = document.createElement("p");
+        f.className = "flag";
+        f.textContent = "Blind spot: " + p.dk + " “Don’t know” answers.";
+        c.appendChild(f);
+      }
+      box.appendChild(c);
+    });
+
+    // Biggest single exposure
+    var top = null;
+    state.list.forEach(function (q) { var v = state.a[q.id]; if (v >= 4 && (!top || v > state.a[top.id])) top = q; });
+    $("r-top-block").hidden = !top;
+    if (top) {
+      $("r-top").textContent = top.risk + " (" + PHASES[top.phase].name + ", stage " + top.stage + ")";
+    }
+
+    // Blind spots
+    var blind = ps.filter(function (p) { return p.dk >= 2; });
+    $("r-blind-block").hidden = !blind.length || none.length === 3;
+    if (blind.length) {
+      $("r-blind").textContent = "You answered “Don’t know” to two or more questions " + joinNames(names(blind)) + ". Find out before you decide anything else: a blind spot in one phase can hide the largest exposure.";
+    }
+
+    // Channels
+    var chs = state.list.filter(function (q) { return q.channel && state.a[q.id] >= 4; });
+    $("r-channel-block").hidden = !state.channel;
+    if (state.channel) {
+      $("r-channel").textContent = chs.length
+        ? "Your answers switch on " + joinNames(chs.map(function (q) { return q.ch; })) + ". Each works at a different stage of the loop, with its own commercial logic, so each needs its own response and its own measure."
+        : "None of the four channel questions scored high. Social commerce is moving up the value scale as buyer confidence grows, so check again in six to twelve months.";
+    }
+
+    // Answers table
+    var t = $("r-answers");
+    t.innerHTML = "<tr><th>#</th><th>Question</th><th>Your answer</th></tr>";
+    state.list.forEach(function (q) {
+      var v = state.a[q.id], tr = document.createElement("tr");
+      [q.id, q.text, v === 0 ? "Don’t know" : v ? v + " – " + SCALES[q.scale][v - 1] : "–"].forEach(function (x) {
+        var td = document.createElement("td"); td.textContent = x; tr.appendChild(td);
+      });
+      t.appendChild(tr);
+    });
+
+    // Board question: the most exposed phase (ties go to the earlier phase)
+    var BOARDQ = {
+      before: "Who could know that your customers need you before you do – and what would it take for that to be you?",
+      during: "If an AI assistant chose for your customers tomorrow, would it choose you – and how would you know?",
+      after: "Who holds your customers after the sale, and what stops them leaving at the next renewal?"
+    };
+    var ranked = ps.filter(function (p) { return p.avg !== null; }).sort(function (x, y) { return y.avg - x.avg; });
+    $("r-boardq").textContent = ranked.length ? BOARDQ[ranked[0].key] : "How are your customers discovering, choosing and staying with you – and who else can see it?";
+
+    // Mail link carries the result summary, written by the person's own mail client
+    var body = "I have taken Part 1 of the AI Strategy Check.\n\n" + h + "\n" +
+      ps.map(function (p) { return PHASES[p.key].name + ": " + LEVEL_NAME[p.level]; }).join("\n") +
+      "\n\nI'd like to talk it through." + (src ? "\n\n(Source: " + src + ")" : "");
+    $("mail").href = "mailto:kieran@silicamentis.eu?subject=" + encodeURIComponent("AI Strategy Check: my result") + "&body=" + encodeURIComponent(body);
+
+    show("s-result");
+    $("r-title").focus({ preventScroll: true });
+  }
+
+  // Wiring
+  $("go").addEventListener("click", function () { show("s-screen"); $("screen-q").focus({ preventScroll: true }); });
+  document.querySelectorAll("[data-screen]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      state.channel = b.getAttribute("data-screen") === "yes";
+      buildList();
+      state.i = 0;
+      show("s-q");
+      renderQ();
+    });
+  });
+  $("screen-back").addEventListener("click", function () { show("s-intro"); });
+  $("dk").addEventListener("click", function () { answer(0); });
+  $("q-back").addEventListener("click", function () {
+    if (state.i > 0) { state.i--; renderQ(); } else { show("s-screen"); }
+  });
+  $("print").addEventListener("click", function () { window.print(); });
+  $("redo").addEventListener("click", function () { state = { channel: null, list: [], i: 0, a: {} }; show("s-intro"); });
+})();
+</script>
+</body>
+</html>
