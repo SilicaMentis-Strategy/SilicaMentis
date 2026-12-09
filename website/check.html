@@ -137,6 +137,17 @@ p { margin: 14px 0 0; }
   .card, .quote, .next > div { break-inside: avoid; }
 }
 
+.share { margin-top: 18px; }
+.share-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.share-row input { font: inherit; font-size: 15px; padding: 11px 12px; border: 2px solid #44484D; background: #FFFFFF; color: var(--flint); border-radius: 0; min-width: 0; }
+.share-consent { margin-top: 10px; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--steel-light); }
+.share-consent input { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--spark); }
+.share-consent a, .share-alt a, .share-done a { color: var(--paper); }
+.share-error { margin-top: 8px; font-size: 14px; font-weight: 600; color: #F4A27A; min-height: 1.2em; }
+.share-done h3 { color: var(--paper); }
+.share-alt { margin-top: 14px; font-size: 14px; }
+[hidden] { display: none !important; }
+@media (max-width: 640px) { .share-row { grid-template-columns: minmax(0, 1fr); } }
 /* Main navigation (shared with assets/site.css) */
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; font-size: 15px; }
 .site-nav a { color: var(--paper); text-decoration: none; padding: 10px 0; }
@@ -146,6 +157,7 @@ p { margin: 14px 0 0; }
 </style>
 <!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
+<script src="assets/track.js" defer></script>
 </head>
 <body>
 
@@ -167,6 +179,7 @@ p { margin: 14px 0 0; }
       <a href="ai-market-scan.html">AI Market Scan <span class="arrow" aria-hidden="true">→</span></a>
       <a href="prototyping.html">Prototyping</a>
       <span class="nav-sep" aria-hidden="true"></span>
+      <a href="questions.html">Video Series</a>
       <a href="about.html">About</a>
     </nav>
   </div>
@@ -187,7 +200,7 @@ p { margin: 14px 0 0; }
       <ul class="points">
         <li><b>About 4 minutes</b>Seven questions for any business, and four more if you run a marketplace or sell to consumers.</li>
         <li><b>Your result now</b>Your exposure in each phase of the loop, your biggest single risk and any blind spots, on screen.</li>
-        <li><b>Private</b>No email and no sign-up. Your answers stay in your browser and are not sent to us.</li>
+        <li><b>Private</b>No email and no sign-up. Your answers stay in your browser unless you choose to send your result to Kieran.</li>
       </ul>
       <div class="start-row">
         <button class="btn" id="go">Start the check</button>
@@ -251,8 +264,28 @@ p { margin: 14px 0 0; }
 
       <div class="cta no-print">
         <h2>Most businesses find out where they are exposed when demand goes missing. You now know where to look.</h2>
-        <p>Talk your result through with Kieran Hanrahan in a free 30-minute conversation: what it means for your business, and the first move worth making.</p>
-        <p><a class="btn spark" id="mail" href="mailto:kieran@silicamentis.eu">Book a free conversation</a></p>
+        <p>Talk your result through with Kieran Hanrahan in a free 30-minute conversation: what it means for your business, and the first move worth making. Send him your result and he will reply within two working days.</p>
+        <!-- SEND MY RESULT – Netlify Forms (form name "check-result"). The summary field is filled in by the script below.
+             Disclosed in privacy.html, sections 02 and 06. -->
+        <form class="share" id="share" name="check-result" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website-url" novalidate>
+          <input type="hidden" name="form-name" value="check-result">
+          <input type="hidden" name="result-summary" id="result-summary" value="">
+          <p hidden><label>Leave this empty: <input name="website-url"></label></p>
+          <div class="share-row">
+            <input type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+            <input type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required>
+            <input type="text" name="organisation" placeholder="Organisation" aria-label="Organisation" autocomplete="organization" required>
+          </div>
+          <label class="share-consent"><input type="checkbox" name="consent" value="yes" required><span>Send my result and contact details to Kieran so he can reply about a conversation. I have read the <a href="privacy.html">privacy notice</a>.</span></label>
+          <label class="share-consent"><input type="checkbox" name="mailing-list" value="yes"><span>Also send me occasional SilicaMentis emails (optional; unsubscribe at any time).</span></label>
+          <p class="share-error" role="alert" aria-live="polite"></p>
+          <p><button class="btn spark" type="submit">Send my result to Kieran</button></p>
+        </form>
+        <div class="share-done" hidden tabindex="-1">
+          <h3>Thank you – your result is with Kieran.</h3>
+          <p>You'll hear back from kieran@silicamentis.eu within two working days. Save a copy of your result with the button below.</p>
+        </div>
+        <p class="share-alt">Prefer to tell us more first? <a href="index.html?from=check#start">Use the enquiry form</a>.</p>
       </div>
 
       <div class="block no-print">
@@ -273,7 +306,7 @@ p { margin: 14px 0 0; }
         <button class="btn" id="print">Save or print your result</button>
         <button class="btn ghost" id="redo">Start again</button>
       </div>
-      <p class="small">Your answers are not stored or sent anywhere. Closing this page clears them. Scoring: each answer scores 0 to 100; a phase averages its answered questions, and reads low below 35, moderate from 35 to 65 and high above 65. “Don’t know” is not scored.</p>
+      <p class="small">Your answers are not stored or sent anywhere unless you send your result to Kieran. Closing this page clears them. Scoring: each answer scores 0 to 100; a phase averages its answered questions, and reads low below 35, moderate from 35 to 65 and high above 65. “Don’t know” is not scored.</p>
     </section>
 
   </div>
@@ -515,14 +548,26 @@ p { margin: 14px 0 0; }
     var body = "I have taken Part 1 of the AI Strategy Check.\n\n" + h + "\n" +
       ps.map(function (p) { return PHASES[p.key].name + ": " + LEVEL_NAME[p.level]; }).join("\n") +
       "\n\nI'd like to talk it through." + (src ? "\n\n(Source: " + src + ")" : "");
-    $("mail").href = "mailto:kieran@silicamentis.eu?subject=" + encodeURIComponent("AI Strategy Check: my result") + "&body=" + encodeURIComponent(body);
+    $("result-summary").value = body;
+    if (window.smTrack) smTrack("check-finished");
 
     show("s-result");
     $("r-title").focus({ preventScroll: true });
   }
 
   // Wiring
-  $("go").addEventListener("click", function () { show("s-screen"); $("screen-q").focus({ preventScroll: true }); });
+  $("share").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = $("share"), err = f.querySelector(".share-error"), btn = f.querySelector("button");
+    err.textContent = "";
+    var bad = f.querySelector("input:invalid:not([type=hidden])");
+    if (bad) { err.textContent = bad.name === "consent" ? "Please tick the first box to send your result." : "Please add your name, a valid work email and your organisation."; bad.focus(); return; }
+    btn.disabled = true; btn.textContent = "Sending…";
+    fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(f)).toString() })
+      .then(function (r) { if (!r.ok) throw 0; f.hidden = true; var d = document.querySelector(".share-done"); d.hidden = false; d.focus(); if (window.smTrack) smTrack("check-result-sent"); })
+      .catch(function () { btn.disabled = false; btn.textContent = "Send my result to Kieran"; err.textContent = "Sorry, that did not send. Please try again, or email kieran@silicamentis.eu."; });
+  });
+  $("go").addEventListener("click", function () { if (window.smTrack) smTrack("check-started"); show("s-screen"); $("screen-q").focus({ preventScroll: true }); });
   document.querySelectorAll("[data-screen]").forEach(function (b) {
     b.addEventListener("click", function () {
       state.channel = b.getAttribute("data-screen") === "yes";

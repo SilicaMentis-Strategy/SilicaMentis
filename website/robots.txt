@@ -5,26 +5,32 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
+Disallow: /e/
 
 # AI crawlers, named so the welcome is explicit
 User-agent: GPTBot
 Allow: /
 Disallow: /admin/
+Disallow: /e/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /admin/
+Disallow: /e/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin/
+Disallow: /e/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /admin/
+Disallow: /e/
 
 User-agent: CCBot
 Allow: /
 Disallow: /admin/
+Disallow: /e/
 
 Sitemap: https://silicamentis.eu/sitemap.xml

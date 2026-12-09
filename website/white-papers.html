@@ -83,6 +83,12 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
 .waitlist .wl-error { margin-top: 8px; font-size: 14px; font-weight: 500; color: #9A3412; min-height: 1.2em; }
 .waitlist .wl-done { font-size: 16px; font-weight: 500; }
 
+.brief-fig { margin: 20px 0 0; }
+.brief-fig img { display: block; width: 100%; height: auto; background: #FFFFFF; }
+.brief-fig figcaption { margin-top: 8px; font-size: 14px; color: var(--steel); }
+.brief-core { padding: 16px 20px; border-left: 4px solid var(--spark); background: var(--paper-deep); }
+details.srcs { margin-top: 16px; }
+details.srcs summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
 /* Main navigation (shared with assets/site.css) */
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; font-size: 15px; }
 .site-nav a { color: var(--paper); text-decoration: none; padding: 10px 0; }
@@ -92,6 +98,7 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
 </style>
 <!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
+<script src="assets/track.js" defer></script>
 </head>
 <body>
 
@@ -113,6 +120,7 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
       <a href="ai-market-scan.html">AI Market Scan <span class="arrow" aria-hidden="true">→</span></a>
       <a href="prototyping.html">Prototyping</a>
       <span class="nav-sep" aria-hidden="true"></span>
+      <a href="questions.html">Video Series</a>
       <a href="about.html">About</a>
     </nav>
   </div>
@@ -143,7 +151,7 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
           <input type="hidden" name="form-name" value="waitlist">
           <input type="hidden" name="paper" value="What Do Customers Value Now?">
           <p hidden><label>Leave this empty: <input name="website-url"></label></p>
-          <p class="wl-label">Join the waitlist and get it the day it is published.</p>
+          <p class="wl-label">Due February 2027. Join the waitlist and get it the day it is published.</p>
           <div class="wl-row">
             <input type="text" name="first-name" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
             <input type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required>
@@ -157,9 +165,37 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
       </div>
     </section>
 
+    <section id="in-brief">
+      <h2><span class="n">02</span>Who Owns the Customer Now? In brief</h2>
+      <p>For twenty years most businesses worked to a funnel: a customer notices a need, searches, compares and buys, and whoever stood in front of the customer at the moment of decision held the value. That picture is eroding. The customer journey is now a loop, and each turn feeds the prediction of the next.</p>
+      <figure class="brief-fig">
+        <img src="assets/anticipation-loop.png" width="1600" height="800" alt="The Anticipation Loop in three phases: before the need (−2 anticipate, −1 prompt), the squeezed middle (0 discover, 1 consider, 2 transact) and after the sale (3 use, 4 renew), with renew feeding back to anticipate">
+        <figcaption>The Anticipation Loop. Stage 0 is the moment the customer starts to search.</figcaption>
+      </figure>
+      <p class="brief-core"><strong>The core finding.</strong> Most businesses are not being out-competed in the middle of the journey. They are in danger of being bypassed entirely, both upstream and downstream.</p>
+      <h3>Five forces reshaping the loop</h3>
+      <ol>
+        <li><strong>AI assistants and agents compress the middle.</strong> They answer, compare and recommend without a visit to your website, and agents can complete the purchase.</li>
+        <li><strong>Prediction moves upstream.</strong> Whoever sees the usage, the data or the calendar predicts the next need before the customer acts.</li>
+        <li><strong>Content and communities shape demand.</strong> Creators, video and peer groups form the shortlist before the customer reaches you.</li>
+        <li><strong>The relationship after the sale moves.</strong> Whoever runs the conversation after the sale holds the usage data that predicts the next purchase.</li>
+        <li><strong>Switching becomes effortless.</strong> AI assistants re-run the comparison at every renewal, and agents can carry out the switch.</li>
+      </ol>
+      <h3>Three assumptions that have moved</h3>
+      <ol>
+        <li><strong>“We own the moment our customer decides.”</strong> AI assistants, platforms and communities now shape the choice before the customer arrives.</li>
+        <li><strong>“Our size or niche protects us.”</strong> AI surfaces whatever it is asked, and automation makes entering a market cheap.</li>
+        <li><strong>“We have one main competitor.”</strong> AI assistants answer the customer’s need, not the seller’s category, so rivals arrive from markets you never tracked.</li>
+      </ol>
+      <div class="callout"><strong>Value migration.</strong> Whoever predicts the need first, or holds the relationship after, captures the value. A better experience in the middle will not protect you.</div>
+      <p><a href="assets/who-owns-the-customer-now.pdf">Read the full paper (PDF, 6 pages)</a> · <strong><a href="check">See where your business is exposed: take the free AI Strategy Check</a></strong></p>
+    </section>
+
     <section id="sources">
-      <h2><span class="n">02</span>Sources</h2>
+      <h2><span class="n">03</span>Sources</h2>
       <p>Sources are listed by paper, in alphabetical order. Links were checked when each paper was published.</p>
+      <details class="srcs">
+      <summary>Show all sources</summary>
 
       <h3 id="sources-loop">Who Owns the Customer Now?</h3>
       <ul class="refs">
@@ -220,10 +256,11 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
         <li>Slywotzky, A. J. (1996). <em>Value Migration: How to Think Several Moves Ahead of the Competition</em>. Harvard Business School Press.</li>
         <li>Teece, D. J. (1986). Profiting from technological innovation: implications for integration, collaboration, licensing and public policy. <em>Research Policy</em>, 15(6).</li>
       </ul>
+      </details>
     </section>
 
     <section id="ireland">
-      <h2><span class="n">03</span>Further reading: Ireland</h2>
+      <h2><span class="n">04</span>Further reading: Ireland</h2>
       <p>Irish sources on AI policy, regulation and adoption, including in insurance, farming and accountancy. They inform both papers but are not all cited in them.</p>
       <ul class="refs">
         <li>AI Advisory Council (2025, February). <a href="https://enterprise.gov.ie/en/publications/publication-files/ai-advisory-council-recommendations-helping-to-shape-irelands-ai-future.pdf"><em>Ireland’s AI Advisory Council recommendations: helping to shape Ireland’s AI future</em></a>. Department of Enterprise, Trade and Employment.</li>
@@ -256,7 +293,7 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
       if (!f.querySelector('[name=waitlist-consent]').checked) { err.textContent = 'Please tick the first box to join the waitlist.'; return; }
       btn.disabled = true; btn.textContent = 'Sending…';
       fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
-        .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; done.focus(); })
+        .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; done.focus(); if (window.smTrack) smTrack('waitlist-joined'); })
         .catch(function () { btn.disabled = false; btn.textContent = 'Join'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
     });
   });

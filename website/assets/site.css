@@ -460,3 +460,26 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
 .mx-figure figcaption { margin-top: 12px; font-size: 15px; color: var(--steel); }
 .mx-hint { display: none; margin-bottom: 8px; font-size: 14px; color: var(--steel); }
 @media (max-width: 700px) { .mx-hint { display: block; } }
+
+/* ===== Sectors strip (home, Who it's for) ===== */
+.sectors { margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.sectors > div { border-top: 3px solid var(--spark); padding-top: 14px; font-size: 16px; }
+.sector-name { font-family: var(--serif); font-size: 22px; font-weight: 600; margin-bottom: 6px !important; }
+.social-link[href="#"] { display: none; }
+.example-link { margin-top: 28px; font-size: 18px; font-weight: 600; }
+
+/* ===== Worked example: ranked questions table ===== */
+.table-scroll { margin-top: 40px; overflow-x: auto; }
+.ranked { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 16px; background: var(--paper-deep); }
+.ranked th { text-align: left; font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); padding: 12px 14px; border-bottom: 2px solid var(--flint); }
+.ranked td { padding: 14px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.ranked td:first-child { font-family: var(--mono); font-weight: 600; color: var(--spark); }
+.ranked td:nth-child(2) { font-family: var(--serif); font-size: 18px; font-weight: 500; }
+
+/* ===== Video series list ===== */
+.qlist { list-style: none; counter-reset: q; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.qlist li { counter-increment: q; background: var(--paper-deep); padding: 24px 24px 26px; border-top: 3px solid var(--flint); }
+.qlist .q-level { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--spark-dark); }
+.qlist h3 { margin-top: 8px; font-size: 22px; line-height: 1.25; }
+.qlist p:last-child { margin-top: 8px; font-size: 15px; }
+.button.social-link[href="#"] { display: none; }

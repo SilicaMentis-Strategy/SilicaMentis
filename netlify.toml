@@ -15,6 +15,12 @@
     X-Frame-Options = "DENY"
     Cache-Control = "no-store"
 
+# Funnel counter pages (see website/assets/track.js): never indexed.
+[[headers]]
+  for = "/e/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 # One address for search engines: send www to the bare domain (Netlify's primary domain).
 [[redirects]]
   from = "https://www.silicamentis.eu/*"
