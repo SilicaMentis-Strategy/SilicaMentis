@@ -5,6 +5,8 @@ Source for the SilicaMentis Strategy website: static HTML and assets, no build s
 ## Files
 - `index.html` – home page
 - `white-papers.html`, `check.html` (Free Strategy Check), `ai-market-scan.html`, `prototyping.html`, `about.html` – the sequence pages in the top navigation
+- `scan-example.html` (worked AI Market Scan example, invented business), `questions.html` (video series)
+- `e/` – funnel counter pages, loaded invisibly by `assets/track.js` so Metricool counts Check starts and finishes, results sent, paper downloads and waitlist joins (read them in Metricool as visits to /e/…)
 - `assets/site.css` – shared styles for the home, AI Market Scan, Prototyping and About pages
 - `privacy.html` – privacy notice
 - `assets/` – images, logos and other site files
