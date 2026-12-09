@@ -68,6 +68,21 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
 .refs li { margin: 10px 0; padding-left: 24px; text-indent: -24px; }
 @media (max-width: 600px) { .contents ol { columns: 1; } }
 
+.button { display: inline-block; background: var(--spark); color: #FFFFFF; border: 0; cursor: pointer; font-family: var(--sans); font-weight: 600; border-radius: 2px; }
+.button:hover { background: #A9441A; }
+[hidden] { display: none !important; }
+/* ===== Waitlist (forthcoming white paper) ===== */
+.waitlist { padding-top: 20px; }
+.waitlist .wl-label { font-size: 15px; font-weight: 600; }
+.waitlist .wl-row { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+.waitlist input[type=text], .waitlist input[type=email] { flex: 1 1 140px; min-width: 0; font: inherit; font-size: 15px; color: var(--flint); border: 2px solid var(--rule); background: #FFFFFF; padding: 10px 12px; border-radius: 0; }
+.waitlist input:focus { outline: none; border-color: var(--flint); }
+.waitlist .button { padding: 12px 20px; font-size: 15px; }
+.waitlist .wl-consent { margin-top: 10px; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.45; }
+.waitlist .wl-consent input { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--spark); }
+.waitlist .wl-error { margin-top: 8px; font-size: 14px; font-weight: 500; color: #9A3412; min-height: 1.2em; }
+.waitlist .wl-done { font-size: 16px; font-weight: 500; }
+
 /* Main navigation (shared with assets/site.css) */
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; font-size: 15px; }
 .site-nav a { color: var(--paper); text-decoration: none; padding: 10px 0; }
@@ -122,6 +137,23 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
         <p class="status">Forthcoming</p>
         <h3>What Do Customers Value Now?</h3>
         <p>Why value is moving as AI changes how customers’ needs are met, and what leaders in Ireland should do about it. The companion paper explains why the migration happens, need by need, across any industry.</p>
+        <!-- WAITLIST – Netlify Forms (form name "waitlist"). Submissions: Netlify > Site > Forms.
+             The mailing-list box is a separate, optional opt-in (privacy notice, sections 02, 03 and 06). -->
+        <form class="waitlist" name="waitlist" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website-url" novalidate>
+          <input type="hidden" name="form-name" value="waitlist">
+          <input type="hidden" name="paper" value="What Do Customers Value Now?">
+          <p hidden><label>Leave this empty: <input name="website-url"></label></p>
+          <p class="wl-label">Join the waitlist and get it the day it is published.</p>
+          <div class="wl-row">
+            <input type="text" name="first-name" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+            <input type="email" name="email" placeholder="Work email" aria-label="Work email" autocomplete="email" required>
+            <button class="button" type="submit">Join</button>
+          </div>
+          <label class="wl-consent"><input type="checkbox" name="waitlist-consent" value="yes" required><span>Email me when the paper is published. I have read the <a href="privacy.html">privacy notice</a>.</span></label>
+          <label class="wl-consent"><input type="checkbox" name="mailing-list" value="yes"><span>Also send me occasional SilicaMentis emails (optional; unsubscribe at any time).</span></label>
+          <p class="wl-error" role="alert" aria-live="polite"></p>
+        </form>
+        <p class="wl-done" hidden tabindex="-1">You're on the list. You'll get an email when the paper is published.</p>
       </div>
     </section>
 
@@ -174,6 +206,34 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
         <li>The Next Web (2026). <a href="https://thenextweb.com/news/chatgpt-1-billion-weekly-active-users-openai-target"><em>OpenAI hit its billion-user goal</em></a>.</li>
         <li>Zahavi, A. (1975). Mate selection: a selection for a handicap. <em>Journal of Theoretical Biology</em>, 53(1).</li>
       </ul>
+
+      <h3 id="sources-frameworks">Frameworks reviewed for <em>What Do Customers Value Now?</em></h3>
+      <p>Theories of value and customer needs evaluated when choosing the paper’s underlying framework, including those set aside. The frameworks the paper adopts (Max-Neef, self-determination theory, the Kano model, information foraging and costly signalling) are in the list above.</p>
+      <ul class="refs">
+        <li>Almquist, E., Cleghorn, J. and Sherer, L. (2018, March–April). <a href="https://hbr.org/2018/03/the-b2b-elements-of-value"><em>The B2B elements of value</em></a>. <em>Harvard Business Review</em>. Bain &amp; Company.</li>
+        <li>Almquist, E., Senior, J. and Bloch, N. (2016, September). <a href="https://hbr.org/2016/09/the-elements-of-value"><em>The elements of value</em></a>. <em>Harvard Business Review</em>. Bain &amp; Company.</li>
+        <li>Autor, D. and Thompson, N. (2025). <a href="https://www.nber.org/papers/w33941"><em>Expertise</em></a>. <em>Journal of the European Economic Association</em>, 23(4); NBER Working Paper 33941.</li>
+        <li>Christensen, C. M. and Raynor, M. E. (2003). <em>The Innovator’s Solution: Creating and Sustaining Successful Growth</em>. Harvard Business School Press.</li>
+        <li>Griskevicius, V. and Kenrick, D. T. (2013). Fundamental motives: how evolutionary needs influence consumer behavior. <em>Journal of Consumer Psychology</em>, 23(3).</li>
+        <li>Holbrook, M. B. (ed.) (1999). <em>Consumer Value: A Framework for Analysis and Research</em>. Routledge.</li>
+        <li>Maslow, A. H. (1943). A theory of human motivation. <em>Psychological Review</em>, 50(4).</li>
+        <li>Slywotzky, A. J. (1996). <em>Value Migration: How to Think Several Moves Ahead of the Competition</em>. Harvard Business School Press.</li>
+        <li>Teece, D. J. (1986). Profiting from technological innovation: implications for integration, collaboration, licensing and public policy. <em>Research Policy</em>, 15(6).</li>
+      </ul>
+    </section>
+
+    <section id="ireland">
+      <h2><span class="n">03</span>Further reading: Ireland</h2>
+      <p>Irish sources on AI policy, regulation and adoption, including in insurance, farming and accountancy. They inform both papers but are not all cited in them.</p>
+      <ul class="refs">
+        <li>AI Advisory Council (2025, February). <a href="https://enterprise.gov.ie/en/publications/publication-files/ai-advisory-council-recommendations-helping-to-shape-irelands-ai-future.pdf"><em>Ireland’s AI Advisory Council recommendations: helping to shape Ireland’s AI future</em></a>. Department of Enterprise, Trade and Employment.</li>
+        <li>Central Bank of Ireland (2025). <a href="https://centralbank.ie/docs/default-source/publications/regulatory-and-supervisory-outlook-reports/regulatory-supervisory-outlook-report-2025.pdf"><em>Regulatory &amp; Supervisory Outlook Report 2025</em></a>, Spotlight 2: Artificial intelligence.</li>
+        <li>Chartered Accountants Ireland (2026, 19 November). <a href="https://www.charteredaccountants.ie/News/knowledge-centre-news-item/eight-in-10-chartered-accountants-now-use-ai-weekly-as-profession-embraces-new-technology"><em>Eight in 10 Chartered Accountants now use AI weekly as profession embraces new technology</em></a>. Chartered Accountants Worldwide research by Ipsos.</li>
+        <li>Department of Enterprise, Trade and Employment (2024, November). <a href="https://enterprise.gov.ie/en/publications/publication-files/national-ai-strategy-refresh-2024.pdf"><em>Ireland’s National AI Strategy: AI – Here for Good. Refresh 2024</em></a>.</li>
+        <li>Houses of the Oireachtas (2025, December). <a href="https://www.oireachtas.ie/en/committees/34/artificial-intelligence/"><em>Joint Committee on Artificial Intelligence: first interim report</em></a>.</li>
+        <li>Irish Farmers Journal (2026). <a href="https://www.farmersjournal.ie/focus/agri-technology/the-most-and-least-used-technologies-on-irish-dairy-farms-936165">report on Teagasc research into technology use on 250 Irish dairy farms</a> (Parce, Palma-Molina and Loughrey, <em>Frontiers in Animal Science</em>, September 2026).</li>
+        <li>Regan, Á. (2021). <a href="https://teagasc.ie/wp-content/uploads/media/website/publications/2021/Digital-Technologies-for-Irish-Farmers.pdf"><em>Digital technologies for Irish farmers</em></a>. Teagasc.</li>
+      </ul>
     </section>
   </div>
 </main>
@@ -185,5 +245,22 @@ th { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing
   </div>
 </footer>
 
+<script>
+/* Waitlist forms: send to Netlify in the background and confirm in place. */
+(function () {
+  document.querySelectorAll('form.waitlist').forEach(function (f) {
+    var err = f.querySelector('.wl-error'), done = f.nextElementSibling, btn = f.querySelector('button');
+    f.addEventListener('submit', function (e) {
+      e.preventDefault(); err.textContent = '';
+      if (!f.querySelector('[name=first-name]').value.trim() || !f.querySelector('[name=email]').checkValidity() || !f.querySelector('[name=email]').value) { err.textContent = 'Please add your first name and a valid work email.'; return; }
+      if (!f.querySelector('[name=waitlist-consent]').checked) { err.textContent = 'Please tick the first box to join the waitlist.'; return; }
+      btn.disabled = true; btn.textContent = 'Sending…';
+      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
+        .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; done.focus(); })
+        .catch(function () { btn.disabled = false; btn.textContent = 'Join'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
+    });
+  });
+})();
+</script>
 </body>
 </html>

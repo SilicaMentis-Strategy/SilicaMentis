@@ -21,7 +21,7 @@ Not a fit for tactical or operational work: choosing or rolling out AI tools, st
 A sequence of four steps; the first two are free.
 1. White papers (free): Who Owns the Customer Now? shows where AI is moving value in the customer journey; the companion paper, What Do Customers Value Now? (forthcoming), explains why.
 2. The AI Strategy Check (free): a four-minute self-assessment of where a business is exposed across the customer journey. Its answers feed into the AI Market Scan.
-3. The AI Market Scan, at a fixed fee agreed in writing: short interviews with the senior team and a review of the market, giving the strategic AI questions the board or senior team should be asking, ranked, a stance on each signal (wait, buy, partner or build) and which question to test first. Republic of Ireland first; a UK edition will follow.
+3. The AI Market Scan, at a fixed fee agreed in writing: short interviews with the senior team and a review of the market, giving the strategic AI questions the board or senior team should be asking, ranked, a stance on each signal (wait, buy, partner or build) and which question to test first. Built for larger businesses in Ireland; a UK edition will follow, to allow for different regulatory conditions.
 4. Prototyping, if required: a prototype that tests the chosen question on the client's own data, and a readout with a clear recommendation, scoped and priced in writing before work begins.
 
 ## Questions buyers ask
