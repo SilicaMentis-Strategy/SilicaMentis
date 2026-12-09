@@ -59,11 +59,10 @@ p { margin: 14px 0 0; }
 .points b { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--spark); margin-bottom: 6px; }
 .start-row { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
 
-/* Loop strip */
-.loop { margin: 40px 0 0; display: grid; grid-template-columns: 2fr 3fr 2fr; gap: 8px; font-size: 13px; }
-.loop div { padding: 12px 14px; background: var(--paper-deep); }
-.loop .k { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); }
-.loop .v { font-weight: 600; margin-top: 2px; }
+/* Loop figure */
+.loopfig { margin: 36px 0 0; background: #fff; padding: 12px; }
+.loopfig img { display: block; width: 100%; height: auto; }
+.loopfig figcaption { margin-top: 8px; font-size: 14px; font-style: italic; color: var(--steel); }
 
 /* Question screen */
 .progress { height: 4px; background: var(--rule); margin-bottom: 28px; }
@@ -72,14 +71,16 @@ p { margin: 14px 0 0; }
 .qmeta .phase { color: var(--spark); }
 .qtext { font-family: var(--serif); font-weight: 600; font-size: clamp(22px, 3vw, 28px); line-height: 1.3; }
 .qhint { margin-top: 10px; color: var(--steel); font-size: 15px; }
-.opts { margin-top: 28px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.opts { margin-top: 28px; display: grid; grid-template-columns: 5fr 1fr; gap: 16px; }
+.scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
 .opt { position: relative; text-align: left; font: 500 15px/1.3 var(--sans); padding: 34px 12px 14px; background: #fff; color: var(--flint); border: 2px solid var(--rule); cursor: pointer; min-height: 96px; }
 .opt .n { position: absolute; top: 10px; left: 12px; font-family: var(--mono); font-size: 12px; color: var(--steel); }
 .opt:hover { border-color: var(--flint); }
 .opt[aria-pressed="true"] { background: var(--flint); color: var(--paper); border-color: var(--flint); }
 .opt[aria-pressed="true"] .n { color: var(--steel-light); }
-.dk-row { margin-top: 12px; display: flex; justify-content: flex-end; }
-.opt.dk { min-height: 0; padding: 12px 18px; }
+.opt.dk { background: var(--paper-deep); border-style: dashed; border-color: var(--steel-light); color: var(--steel); }
+.opt.dk:hover { border-color: var(--steel); }
+.opt.dk[aria-pressed="true"] { background: var(--steel); color: #fff; border-style: solid; border-color: var(--steel); }
 .nav-row { margin-top: 36px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .yesno { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
 .yesno .opt { min-height: 0; padding: 16px 28px; font-size: 16px; }
@@ -107,6 +108,13 @@ p { margin: 14px 0 0; }
 .next { margin-top: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .next > div { background: var(--paper-deep); padding: 18px 20px; font-size: 15px; }
 .next h3 { font-size: 18px; }
+.next .k { margin: 0 0 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--spark); }
+.boardq { font-family: var(--serif); font-weight: 600; font-size: clamp(20px, 2.6vw, 24px); line-height: 1.35; }
+.cta { margin-top: 40px; padding: 32px 32px 36px; background: var(--flint-deep); color: var(--paper); }
+.cta h2 { color: var(--paper); font-size: clamp(22px, 3vw, 30px); }
+.cta p { color: var(--steel-light); }
+.btn.spark { background: var(--spark); border-color: var(--spark); color: #fff; margin-top: 8px; }
+.btn.spark:hover { background: var(--paper); border-color: var(--paper); color: var(--flint); }
 .actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
 
 .site-footer { background: var(--flint-deep); color: var(--steel-light); font-size: 14px; }
@@ -115,10 +123,10 @@ p { margin: 14px 0 0; }
 
 @media (max-width: 720px) {
   .points, .phases, .next { grid-template-columns: 1fr; }
-  .opts { grid-template-columns: 1fr; }
+  .opts, .scale { grid-template-columns: 1fr; }
+  .opts { gap: 8px; }
   .opt { min-height: 0; padding: 14px 14px 14px 44px; }
   .opt .n { top: 15px; }
-  .loop { grid-template-columns: 1fr; }
 }
 @media print {
   .site-header, .site-footer, .actions, .no-print { display: none !important; }
@@ -158,11 +166,10 @@ p { margin: 14px 0 0; }
       <p class="eyebrow">The AI Strategy Check · Part 1</p>
       <h1>Who owns your customer now?</h1>
       <p class="lead">AI assistants, platforms and communities are taking the moments that matter in the customer journey: before the need is voiced, while the customer compares, and after the sale. This free check shows where your business is exposed, phase by phase.</p>
-      <div class="loop" aria-hidden="true">
-        <div><div class="k">Before the need</div><div class="v">−2 Anticipate · −1 Prompt</div></div>
-        <div><div class="k">During: the squeezed middle</div><div class="v">0 Discover · 1 Consider · 2 Transact</div></div>
-        <div><div class="k">After the sale</div><div class="v">3 Use · 4 Renew</div></div>
-      </div>
+      <figure class="loopfig">
+        <img src="assets/anticipation-loop.png" width="1600" height="800" alt="The Anticipation Loop in three phases: before the need (−2 anticipate, −1 prompt), during the squeezed middle (0 discover, 1 consider, 2 transact) and after the sale (3 use, 4 renew), with renew feeding back to anticipate">
+        <figcaption>The Anticipation Loop: value is moving to the stages before the need and after the sale.</figcaption>
+      </figure>
       <ul class="points">
         <li><b>About 4 minutes</b>Seven questions for any business, and four more if you run a marketplace or sell to consumers.</li>
         <li><b>Your result now</b>Your exposure in each phase of the loop, your biggest single risk and any blind spots, on screen.</li>
@@ -193,8 +200,7 @@ p { margin: 14px 0 0; }
       <div class="qmeta"><span class="phase" id="q-phase"></span><span id="q-count"></span></div>
       <p class="qtext" id="q-text" tabindex="-1"></p>
       <p class="qhint" id="q-hint"></p>
-      <div class="opts" id="opts" role="group" aria-label="Your answer"></div>
-      <div class="dk-row"><button class="opt dk" id="dk" aria-pressed="false">Don’t know</button></div>
+      <div class="opts" role="group" aria-label="Your answer"><div class="scale" id="opts"></div><button class="opt dk" id="dk" aria-pressed="false"><span class="n">?</span>Don’t know</button></div>
       <div class="nav-row">
         <button class="linkbtn" id="q-back">Back</button>
         <span class="small">3 is the neutral middle. Choose “Don’t know” if you are not sure.</span>
@@ -224,13 +230,23 @@ p { margin: 14px 0 0; }
       </div>
 
       <div class="block">
-        <h3>What to do with this</h3>
-        <p>Value is moving upstream and downstream of the traditional customer journey. Whoever predicts the need first, or holds the relationship after the sale, captures it. For each phase where you score high, you have four options: build, buy, partner, or Wait &amp; See. A Wait &amp; See strategy needs an owner, a date, a trigger and a plan; without them, it is drift.</p>
-        <p>Ask these questions again in six to twelve months. AI assistants and agents improve every few months, and your answers will change.</p>
-        <div class="next no-print">
-          <div><h3>Talk it through</h3><p>A free 30-minute conversation about what your result means for your business.</p><p><a id="mail" href="mailto:kieran@silicamentis.eu">Email Kieran Hanrahan</a></p></div>
-          <div><h3>Read the paper</h3><p>The thinking behind the check, with three worked examples: an insurer, farm machinery and accountancy.</p><p><a href="white-papers.html">Who Owns the Customer Now?</a></p></div>
-          <div><h3>Coming next</h3><p>The full Check adds customer needs, where you stand and how ready you are, with a branded report by email.</p></div>
+        <h3>The question for your board</h3>
+        <p class="boardq" id="r-boardq"></p>
+        <p>Value is moving upstream and downstream of the traditional customer journey. Whoever predicts the need first, or holds the relationship after the sale, captures it. For each exposed phase you can build, buy, partner, or Wait &amp; See. A Wait &amp; See strategy needs an owner, a date, a trigger and a plan; without them, it is drift.</p>
+      </div>
+
+      <div class="cta no-print">
+        <h2>Most businesses find out where they are exposed when demand goes missing. You now know where to look.</h2>
+        <p>Talk your result through with Kieran Hanrahan in a free 30-minute conversation: what it means for your business, and the first move worth making.</p>
+        <p><a class="btn spark" id="mail" href="mailto:kieran@silicamentis.eu">Book a free conversation</a></p>
+      </div>
+
+      <div class="block no-print">
+        <h3>Read the thinking behind it</h3>
+        <div class="next">
+          <div><p class="k">Where value is moving</p><h3>Who Owns the Customer Now?</h3><p><a href="white-papers.html">The white papers</a></p></div>
+          <div><p class="k">Why it moves</p><h3>When Information Is Free, What Do Customers Value?</h3><p><a href="white-papers.html">The white papers</a></p></div>
+          <div><p class="k">Coming next</p><h3>The full Check</h3><p>Customer needs, where you stand and how ready you are, with a branded report by email.</p></div>
         </div>
       </div>
 
@@ -309,7 +325,7 @@ p { margin: 14px 0 0; }
     { id: "5", phase: "during", stage: "2 Transact", scale: "likelihood",
       text: "How likely is it that, within three years, an AI agent could complete the purchase for your customer?",
       risk: "An AI agent could complete the purchase for your customer." },
-    { id: "D", phase: "during", stage: "0 Discover to 2 Transact", scale: "agreement", channel: true, ch: "Facebook Marketplace and enthusiast groups",
+    { id: "C", phase: "during", stage: "0 Discover to 2 Transact", scale: "agreement", channel: true, ch: "Facebook Marketplace and enthusiast groups",
       text: "“There is a strong private-sale or enthusiast community around our market.”",
       hint: "How far do you agree?",
       risk: "A strong private-sale or enthusiast community sits around your market, and AI now makes private listings look professional." },
@@ -319,7 +335,7 @@ p { margin: 14px 0 0; }
     { id: "7", phase: "after", stage: "4 Renew", scale: "ease",
       text: "How easily could a customer, or their AI assistant, switch away from you?",
       risk: "A customer, or their AI assistant, could easily switch away from you." },
-    { id: "C", phase: "after", stage: "4 Renew", scale: "frequency", channel: true, ch: "WhatsApp and direct messaging",
+    { id: "D", phase: "after", stage: "4 Renew", scale: "frequency", channel: true, ch: "WhatsApp and direct messaging",
       text: "How often do buyers come back to the same supplier for the next purchase?",
       risk: "Your buyers come back to the same supplier, so whoever runs the direct conversation after the sale – on WhatsApp or elsewhere – holds the repeat purchase." }
   ];
@@ -471,6 +487,15 @@ p { margin: 14px 0 0; }
       });
       t.appendChild(tr);
     });
+
+    // Board question: the most exposed phase (ties go to the earlier phase)
+    var BOARDQ = {
+      before: "Who could know that your customers need you before you do – and what would it take for that to be you?",
+      during: "If an AI assistant chose for your customers tomorrow, would it choose you – and how would you know?",
+      after: "Who holds your customers after the sale, and what stops them leaving at the next renewal?"
+    };
+    var ranked = ps.filter(function (p) { return p.avg !== null; }).sort(function (x, y) { return y.avg - x.avg; });
+    $("r-boardq").textContent = ranked.length ? BOARDQ[ranked[0].key] : "How are your customers discovering, choosing and staying with you – and who else can see it?";
 
     // Mail link carries the result summary, written by the person's own mail client
     var body = "I have taken Part 1 of the AI Strategy Check.\n\n" + h + "\n" +
