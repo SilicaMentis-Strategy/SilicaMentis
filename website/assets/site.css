@@ -415,3 +415,23 @@ legend { padding: 0; margin-top: 8px; font-family: var(--serif); font-size: 28px
   .papers .wrap, .band .wrap, .page-hero .wrap { padding-top: 64px; padding-bottom: 64px; }
   .signoff .sig { font-size: 36px; }
 }
+
+/* ===== About: text beside the photo ===== */
+.about-wrap { display: block !important; }
+.about-person { margin-top: 40px; max-width: 980px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 32px 56px; align-items: center; }
+.about-person .headshot { margin: 0; }
+.about-person .body { padding-top: 0 !important; }
+@media (max-width: 680px) { .about-person { grid-template-columns: minmax(0, 1fr); } }
+
+/* ===== Waitlist (forthcoming white paper) ===== */
+.waitlist { margin-top: auto; padding-top: 20px; }
+.waitlist .wl-label { font-size: 15px; font-weight: 600; }
+.waitlist .wl-row { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+.waitlist input[type=text], .waitlist input[type=email] { flex: 1 1 140px; min-width: 0; font: inherit; font-size: 15px; color: var(--flint); border: 2px solid var(--rule); background: #FFFFFF; padding: 10px 12px; border-radius: 0; }
+.waitlist input:focus { outline: none; border-color: var(--flint); }
+.waitlist .button { padding: 12px 20px; font-size: 15px; }
+.waitlist .wl-consent { margin-top: 10px; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.45; }
+.waitlist .wl-consent input { margin-top: 3px; width: 16px; height: 16px; flex: 0 0 auto; accent-color: var(--spark); }
+.waitlist .wl-error { margin-top: 8px; font-size: 14px; font-weight: 500; color: #9A3412; min-height: 1.2em; }
+.waitlist .wl-done { font-size: 16px; font-weight: 500; }
+.about-person .headshot img { width: 260px; height: 260px; }
