@@ -95,6 +95,23 @@ details.srcs summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--spark); }
 .site-nav .arrow { color: var(--spark); margin-left: 6px; }
 .site-nav .nav-sep { width: 1px; height: 20px; background: #44484D; }
+
+/* Sticky header (matches assets/site.css) */
+html { scroll-padding-top: 96px; }
+.site-header { position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 #3A3D42; }
+.site-nav a.nav-dim { opacity: 0.55; }
+.site-nav a.nav-dim:hover { opacity: 1; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 104px; }
+  .site-header .wrap { padding-top: 10px; padding-bottom: 4px; gap: 4px; }
+  .wordmark svg { width: 28px; height: 28px; }
+  .wordmark-name { font-size: 20px; }
+  .wordmark-sub { display: none; }
+  .site-nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 18px; font-size: 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+              -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { white-space: nowrap; padding: 8px 0; }
+}
 </style>
 <!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
@@ -116,11 +133,12 @@ details.srcs summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
     </a>
     <nav class="site-nav" aria-label="Main">
       <a href="white-papers.html" aria-current="page">White Papers <span class="arrow" aria-hidden="true">→</span></a>
-      <a href="check">Free Strategy Check <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="check">Free Check <span class="arrow" aria-hidden="true">→</span></a>
       <a href="ai-market-scan.html">AI Market Scan <span class="arrow" aria-hidden="true">→</span></a>
       <a href="prototyping.html">Prototyping</a>
       <span class="nav-sep" aria-hidden="true"></span>
       <a href="questions.html">Video Series</a>
+      <a href="vlog.html" class="nav-dim">VLog</a>
       <a href="about.html">About</a>
     </nav>
   </div>
@@ -139,7 +157,7 @@ details.srcs summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
         <p class="status">Read first</p>
         <h3>Who Owns the Customer Now?</h3>
         <p>The changing customer journey: from funnel to loop, and where value is moving. AI assistants, platforms and communities are taking the moments that matter, before the need is voiced and after the sale. Drawn from research tested across the UK and Ireland in 2026.</p>
-        <p><a href="assets/who-owns-the-customer-now.pdf">Download the paper (PDF, 6 pages)</a> · <a href="check">Take the free AI Strategy Check</a></p>
+        <p><a href="assets/who-owns-the-customer-now.pdf">Download the paper (PDF, 6 pages)</a> · <a href="check">Take the free Check</a></p>
       </div>
       <div class="paper">
         <p class="status">Forthcoming</p>
@@ -188,7 +206,7 @@ details.srcs summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
         <li><strong>“We have one main competitor.”</strong> AI assistants answer the customer’s need, not the seller’s category, so rivals arrive from markets you never tracked.</li>
       </ol>
       <div class="callout"><strong>Value migration.</strong> Whoever predicts the need first, or holds the relationship after, captures the value. A better experience in the middle will not protect you.</div>
-      <p><a href="assets/who-owns-the-customer-now.pdf">Read the full paper (PDF, 6 pages)</a> · <strong><a href="check">See where your business is exposed: take the free AI Strategy Check</a></strong></p>
+      <p><a href="assets/who-owns-the-customer-now.pdf">Read the full paper (PDF, 6 pages)</a> · <strong><a href="check">See where your business is exposed: take the free Check</a></strong></p>
     </section>
 
     <section id="sources">

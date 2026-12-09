@@ -6,7 +6,7 @@
 - Builds AI-native prototypes in a private sandbox, using test data or extracts the client chooses to share. Nothing is placed on a live system without the client's explicit written consent.
 - Uses each prototype as research into market structure, customer communication, business models, regulatory compliance, operating model and adoption.
 - Ends each piece of work with a working prototype, the evidence it produced, and a clear recommendation for a board or senior management team.
-- Offers an AI Market Scan: a fixed-fee diagnostic that ranks the strategic AI questions a board or senior team should be asking in its market and identifies which to test first.
+- Offers an AI Market Scan: a diagnostic, from €3,500, that ranks the strategic AI questions a board or senior team should be asking in its market and identifies which to test first.
 
 ## Who it is for
 SilicaMentis works on strategic decisions about AI – direction, not deployment.
@@ -20,14 +20,14 @@ Not a fit for tactical or operational work: choosing or rolling out AI tools, st
 ## How an engagement works
 A sequence of four steps; the first two are free.
 1. White papers (free): Who Owns the Customer Now? shows where AI is moving value in the customer journey; the companion paper, What Do Customers Value Now? (forthcoming), explains why.
-2. The AI Strategy Check (free): a four-minute self-assessment of where a business is exposed across the customer journey. Its answers feed into the AI Market Scan.
-3. The AI Market Scan, at a fixed fee from €3,500 agreed in writing, over four to six weeks: short interviews with the senior team and a review of the market, giving the strategic AI questions the board or senior team should be asking, ranked, a stance on each signal (wait, buy, partner or build) and which question to test first. Built for larger businesses in Ireland; a UK edition will follow, to allow for different regulatory conditions.
+2. The free Check: a four-minute self-assessment of where a business is exposed across the customer journey. Its answers feed into the AI Market Scan.
+3. The AI Market Scan, from €3,500, agreed in writing, over 4–6 weeks: short interviews with the senior team and a review of the market, giving the strategic AI questions the board or senior team should be asking, ranked, a stance on each signal (wait, buy, partner or build) and which question to test first. Built for larger businesses in Ireland; a UK edition will follow, to allow for different regulatory conditions.
 4. Prototyping, if required: a prototype that tests the chosen question on the client's own data, and a readout with a clear recommendation, scoped and priced in writing before work begins.
 
 ## Questions buyers ask
 - Do you need access to our systems? No. Prototypes run in a private sandbox, using test data or extracts the client chooses to share.
 - Who owns what gets built? The client. The original code written for the prototype is theirs, and what they share is kept confidential.
-- What does it cost? The white papers, the AI Strategy Check and a first conversation are free. The AI Market Scan is a fixed fee from €3,500, and every prototype is scoped and priced in writing before any work begins, with no open-ended fees.
+- What does it cost? The white papers, the free Check and a first conversation are free. The AI Market Scan costs from €3,500, and every prototype is scoped and priced in writing before any work begins, with no open-ended fees.
 
 ## About
 Kieran Hanrahan designs and builds the prototypes himself. He holds a Doctorate for research into cross-sectoral partnerships focused on ESG compliance, and a first-class master's in strategic management and planning from the Smurfit School, University College Dublin. SilicaMentis Strategy is based in Ireland.
@@ -40,6 +40,6 @@ Kieran Hanrahan designs and builds the prototypes himself. He holds a Doctorate 
 - About: https://silicamentis.eu/about.html
 - AI Market Scan worked example (invented farm machinery dealership): https://silicamentis.eu/scan-example.html
 - Video series, The question your board should be asking: https://silicamentis.eu/questions.html
-- AI Strategy Check: https://silicamentis.eu/check
+- The free Check: https://silicamentis.eu/check
 - Privacy and confidentiality: https://silicamentis.eu/privacy.html
 - Contact: kieran@silicamentis.eu

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The AI Strategy Check – SilicaMentis Strategy</title>
-<meta name="description" content="A free, four-minute check of where AI is putting your business at risk across the customer journey: before the need, during the purchase and after the sale.">
+<title>The free Check – SilicaMentis Strategy</title>
+<meta name="description" content="The free Check: a four-minute look at where AI is putting your business at risk across the customer journey: before the need, during the purchase and after the sale.">
 <!-- Kept out of search engines until Kieran decides to launch Part 1. Remove this line to launch. -->
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://silicamentis.eu/check">
@@ -154,6 +154,23 @@ p { margin: 14px 0 0; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--spark); }
 .site-nav .arrow { color: var(--spark); margin-left: 6px; }
 .site-nav .nav-sep { width: 1px; height: 20px; background: #44484D; }
+
+/* Sticky header (matches assets/site.css) */
+html { scroll-padding-top: 96px; }
+.site-header { position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 #3A3D42; }
+.site-nav a.nav-dim { opacity: 0.55; }
+.site-nav a.nav-dim:hover { opacity: 1; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 104px; }
+  .site-header .wrap { padding-top: 10px; padding-bottom: 4px; gap: 4px; }
+  .wordmark svg { width: 28px; height: 28px; }
+  .wordmark-name { font-size: 20px; }
+  .wordmark-sub { display: none; }
+  .site-nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 0 18px; font-size: 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+              -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { white-space: nowrap; padding: 8px 0; }
+}
 </style>
 <!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
@@ -175,11 +192,12 @@ p { margin: 14px 0 0; }
     </a>
     <nav class="site-nav" aria-label="Main">
       <a href="white-papers.html">White Papers <span class="arrow" aria-hidden="true">→</span></a>
-      <a href="check" aria-current="page">Free Strategy Check <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="check" aria-current="page">Free Check <span class="arrow" aria-hidden="true">→</span></a>
       <a href="ai-market-scan.html">AI Market Scan <span class="arrow" aria-hidden="true">→</span></a>
       <a href="prototyping.html">Prototyping</a>
       <span class="nav-sep" aria-hidden="true"></span>
       <a href="questions.html">Video Series</a>
+      <a href="vlog.html" class="nav-dim">VLog</a>
       <a href="about.html">About</a>
     </nav>
   </div>
@@ -190,9 +208,9 @@ p { margin: 14px 0 0; }
 
     <!-- 1. Intro -->
     <section id="s-intro">
-      <p class="eyebrow">The AI Strategy Check · Part 1</p>
+      <p class="eyebrow">The free Check · Part 1</p>
       <h1>Who owns your customer now?</h1>
-      <p class="lead">AI assistants, platforms and communities are taking the moments that matter in the customer journey: before the need is voiced, while the customer compares, and after the sale. This free check shows where your business is exposed, phase by phase.</p>
+      <p class="lead">AI assistants, platforms and communities are taking the moments that matter in the customer journey: before the need is voiced, while the customer compares, and after the sale. The free Check shows where your business is exposed, phase by phase.</p>
       <figure class="loopfig">
         <img src="assets/anticipation-loop.png" width="1600" height="800" alt="The Anticipation Loop in three phases: before the need (−2 anticipate, −1 prompt), during the squeezed middle (0 discover, 1 consider, 2 transact) and after the sale (3 use, 4 renew), with renew feeding back to anticipate">
         <figcaption>The Anticipation Loop: value is moving to the stages before the need and after the sale.</figcaption>
@@ -236,7 +254,7 @@ p { margin: 14px 0 0; }
 
     <!-- 4. Result -->
     <section id="s-result" hidden>
-      <p class="eyebrow">Your result · The AI Strategy Check, Part 1</p>
+      <p class="eyebrow">Your result · The free Check, Part 1</p>
       <h1 id="r-title" tabindex="-1">Where your business is exposed</h1>
       <div class="summary"><h2 id="r-headline"></h2><p id="r-summary"></p></div>
       <div class="phases" id="r-phases"></div>
@@ -545,7 +563,7 @@ p { margin: 14px 0 0; }
     $("r-boardq").textContent = ranked.length ? BOARDQ[ranked[0].key] : "How are your customers discovering, choosing and staying with you – and who else can see it?";
 
     // Mail link carries the result summary, written by the person's own mail client
-    var body = "I have taken Part 1 of the AI Strategy Check.\n\n" + h + "\n" +
+    var body = "I have taken Part 1 of the free Check.\n\n" + h + "\n" +
       ps.map(function (p) { return PHASES[p.key].name + ": " + LEVEL_NAME[p.level]; }).join("\n") +
       "\n\nI'd like to talk it through." + (src ? "\n\n(Source: " + src + ")" : "");
     $("result-summary").value = body;
