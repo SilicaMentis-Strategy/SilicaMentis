@@ -21,3 +21,9 @@
   to = "https://silicamentis.eu/:splat"
   status = 301
   force = true
+
+# Short address for the AI Strategy Check, used in the white papers.
+[[redirects]]
+  from = "/check"
+  to = "/check.html"
+  status = 200
