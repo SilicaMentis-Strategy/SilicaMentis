@@ -39,7 +39,6 @@ Kieran Hanrahan designs and builds the prototypes himself. He holds a Doctorate 
 - Prototyping: https://silicamentis.eu/prototyping.html
 - About: https://silicamentis.eu/about.html
 - AI Market Scan worked example (invented farm machinery dealership): https://silicamentis.eu/scan-example.html
-- Video series, The question your board should be asking: https://silicamentis.eu/questions.html
 - The free Check: https://silicamentis.eu/check
 - Privacy and confidentiality: https://silicamentis.eu/privacy.html
 - Contact: kieran@silicamentis.eu

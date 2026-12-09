@@ -21,6 +21,12 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# The video series page was folded into the VLog (9 Dec 2026)
+[[redirects]]
+  from = "/questions.html"
+  to = "/vlog.html"
+  status = 301
+
 # One address for search engines: send www to the bare domain (Netlify's primary domain).
 [[redirects]]
   from = "https://www.silicamentis.eu/*"
