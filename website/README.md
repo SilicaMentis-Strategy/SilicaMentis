@@ -4,6 +4,8 @@ Source for the SilicaMentis Strategy website: static HTML and assets, no build s
 
 ## Files
 - `index.html` – home page
+- `white-papers.html`, `check.html` (Free Strategy Check), `ai-market-scan.html`, `prototyping.html`, `about.html` – the sequence pages in the top navigation
+- `assets/site.css` – shared styles for the home, AI Market Scan, Prototyping and About pages
 - `privacy.html` – privacy notice
 - `assets/` – images, logos and other site files
 - Netlify settings are in `netlify.toml` at the repo root (base directory `website`, response headers)

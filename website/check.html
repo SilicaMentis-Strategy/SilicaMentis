@@ -136,6 +136,13 @@ p { margin: 14px 0 0; }
   .summary h2, .summary p { color: var(--flint); }
   .card, .quote, .next > div { break-inside: avoid; }
 }
+
+/* Main navigation (shared with assets/site.css) */
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; font-size: 15px; }
+.site-nav a { color: var(--paper); text-decoration: none; padding: 10px 0; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--spark); }
+.site-nav .arrow { color: var(--spark); margin-left: 6px; }
+.site-nav .nav-sep { width: 1px; height: 20px; background: #44484D; }
 </style>
 <!-- Metricool visit tracker (cookieless). Disclosed in the privacy notice, sections 02, 04 and 08. -->
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ade9c35126dac6e5d7bbf33a6537f484"})});</script>
@@ -154,7 +161,14 @@ p { margin: 14px 0 0; }
       </svg>
       <span class="wordmark-text"><span class="wordmark-name">SilicaMentis</span><span class="wordmark-sub">Strategy</span></span>
     </a>
-    <a class="back" href="index.html">Back to the site</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="white-papers.html">White Papers <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="check" aria-current="page">Free Strategy Check <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="ai-market-scan.html">AI Market Scan <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="prototyping.html">Prototyping</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="about.html">About</a>
+    </nav>
   </div>
 </header>
 

@@ -18,19 +18,25 @@ SilicaMentis works on strategic decisions about AI – direction, not deployment
 Not a fit for tactical or operational work: choosing or rolling out AI tools, staff AI training, process automation or efficiency projects, or IT implementation and support.
 
 ## How an engagement works
-1. A free first conversation, with no obligation, about the strategic question and whether building something is the right way to answer it.
-2. An AI Market Scan, at a fixed fee agreed in writing: the questions the board or senior team should be asking about AI in its market, ranked, and which one to test first.
-3. A prototype that tests the chosen question on the client's own data, and a readout with a clear recommendation, scoped and priced in writing before work begins.
+A sequence of four steps; the first two are free.
+1. White papers (free): Who Owns the Customer Now? shows where AI is moving value in the customer journey; the companion paper, What Do Customers Value Now? (forthcoming), explains why.
+2. The AI Strategy Check (free): a four-minute self-assessment of where a business is exposed across the customer journey. Its answers feed into the AI Market Scan.
+3. The AI Market Scan, at a fixed fee agreed in writing: short interviews with the senior team and a review of the market, giving the strategic AI questions the board or senior team should be asking, ranked, a stance on each signal (wait, buy, partner or build) and which question to test first. Republic of Ireland first; a UK edition will follow.
+4. Prototyping, if required: a prototype that tests the chosen question on the client's own data, and a readout with a clear recommendation, scoped and priced in writing before work begins.
 
 ## Questions buyers ask
 - Do you need access to our systems? No. Prototypes run in a private sandbox, using test data or extracts the client chooses to share.
 - Who owns what gets built? The client. The original code written for the prototype is theirs, and what they share is kept confidential.
-- What does it cost? The first conversation is free. The AI Market Scan is a fixed fee, and every prototype is scoped and priced in writing before any work begins, with no open-ended fees.
+- What does it cost? The white papers, the AI Strategy Check and a first conversation are free. The AI Market Scan is a fixed fee, and every prototype is scoped and priced in writing before any work begins, with no open-ended fees.
 
 ## About
 Kieran Hanrahan designs and builds the prototypes himself. He holds a Doctorate for research into cross-sectoral partnerships focused on ESG compliance, and a first-class master's in strategic management and planning from the Smurfit School, University College Dublin. SilicaMentis Strategy is based in Ireland.
 
 ## Links
 - Home page: https://silicamentis.eu/
+- White papers: https://silicamentis.eu/white-papers.html
+- AI Market Scan: https://silicamentis.eu/ai-market-scan.html
+- Prototyping: https://silicamentis.eu/prototyping.html
+- About: https://silicamentis.eu/about.html
 - Privacy and confidentiality: https://silicamentis.eu/privacy.html
 - Contact: kieran@silicamentis.eu
