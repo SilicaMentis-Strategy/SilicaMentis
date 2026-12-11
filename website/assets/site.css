@@ -113,6 +113,9 @@ p { margin: 0; }
 .button:hover { background: var(--spark-dark); }
 .button.ghost { background: transparent; color: var(--flint) !important; border: 2px solid var(--flint); padding: 16px 28px; }
 .button.ghost:hover { background: var(--flint); color: var(--paper) !important; }
+/* Greyed-out button: shown but not clickable (e.g. booking, until the Bookings page is live) */
+.button.is-disabled, .button.is-disabled:hover { background: var(--rule); color: var(--steel) !important; cursor: not-allowed; pointer-events: none; }
+.booking-soon { margin-top: 10px; font-size: 15px; opacity: 0.8; }
 
 /* ===== Why now ===== */
 .why .wrap {

@@ -287,6 +287,7 @@
     <h2>What decision is in front of you?</h2>
     <p class="intro">Done the free Check, or have a decision in front of you? Four short questions and your contact details, about a minute. They shape a free 30-minute conversation around your result and your decision.</p>
 
+    <!-- FAQ: keep these three questions and answers word for word in step with the FAQPage block in the JSON-LD at the top of this page. -->
     <div class="faq">
       <div>
         <h3>Do you need access to our systems?</h3>
@@ -381,9 +382,12 @@
       <div class="form-done" tabindex="-1">
         <span class="step-count">Received</span>
         <h3>Thank you – your answers are in.</h3>
-        <p>You'll hear back from kieran@silicamentis.eu within two working days. If you'd rather not wait, choose a time for a free 30-minute Teams call now.</p>
-        <!-- BOOKING LINK: replace # with your Microsoft Bookings page address. While it is #, the button stays hidden. -->
-        <p style="margin-top:24px" data-booking-wrap><a class="button" href="#" data-booking target="_blank" rel="noopener">Choose a time for a call</a></p>
+        <p>You'll hear back from kieran@silicamentis.eu within two working days.</p>
+        <!-- BOOKING (greyed out until the Microsoft Bookings page is live). To switch it on, replace the <span> below with
+             <a class="button" href="BOOKINGS-ADDRESS" target="_blank" rel="noopener">Choose a time for a call</a>,
+             delete the "booking-soon" line, and add back to the sentence above: "If you'd rather not wait, choose a time for a free 30-minute Teams call now." -->
+        <p style="margin-top:24px"><span class="button is-disabled" aria-disabled="true">Choose a time for a call</span></p>
+        <p class="booking-soon">Online booking for a free 30-minute Teams call opens soon.</p>
       </div>
     </div>
 
@@ -403,8 +407,8 @@
     <span>© Kieran Hanrahan 2026</span>
     <span class="links">
       <a href="vlog.html">VLog</a>
-      <!-- LINKEDIN: replace # with Kieran's LinkedIn profile address; while it is #, the link stays hidden. -->
-      <a href="#" class="social-link">LinkedIn</a>
+      <!-- LINKEDIN: removed until the profile address is ready (SEO fix, 11 Dec 2026). To add it back, put
+           <a href="PROFILE-ADDRESS" class="social-link">LinkedIn</a> on this line. -->
       <a href="privacy.html">Privacy</a>
       <a href="privacy.html#cookies">Cookies</a>
     </span>
@@ -442,11 +446,6 @@
       .then(function (r) { if (!r.ok) throw 0; form.style.display = 'none'; done.style.display = 'block'; done.focus(); })
       .catch(function () { send.disabled = false; send.textContent = 'Send'; err.textContent = 'Sorry, that did not send. Please try again, or email kieran@silicamentis.eu.'; });
   });
-  var bk = document.querySelector('[data-booking]');
-  if (bk && bk.getAttribute('href') === '#') {
-    document.querySelector('[data-booking-wrap]').hidden = true;
-    done.querySelector('p').textContent = "You'll hear back from kieran@silicamentis.eu within two working days.";
-  }
   /* Arriving from the Check result: preselect the Check option */
   if (/[?&]from=check\b/.test(location.search)) { var hc = document.getElementById('helpC'); if (hc) hc.checked = true; }
   show(0);
