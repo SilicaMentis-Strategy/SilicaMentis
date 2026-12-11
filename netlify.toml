@@ -21,6 +21,18 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# VLog is a placeholder: keep it out of search engines at both addresses
+# (/vlog and /vlog.html) until it has content. Also set in vlog.html's robots meta.
+[[headers]]
+  for = "/vlog"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/vlog.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 # The video series page was folded into the VLog (9 Dec 2026)
 [[redirects]]
   from = "/questions.html"
